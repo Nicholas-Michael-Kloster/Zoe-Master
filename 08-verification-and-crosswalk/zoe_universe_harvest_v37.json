@@ -1,0 +1,2960 @@
+{
+  "contract": "zoe-universe-harvest/v37",
+  "constitutional": {
+    "measurement_ne_evidence_ne_belief_update_ne_action": true,
+    "advisory_only": true,
+    "clinical_action_authorized": false,
+    "medical_device_cleared": false,
+    "neural_implant_interface_cleared": false,
+    "cure_claim": false,
+    "wet_lab_validation_required": true,
+    "sentience_claimed": false,
+    "zoe_clone_claimed": false,
+    "l5_agi_qualified": false
+  },
+  "commercial_excluded": [
+    "Chalkboard",
+    "ablation",
+    "cerotto",
+    "fieldglass",
+    "kevlar",
+    "nuclide-cryptogate"
+  ],
+  "zoe_monorepo": {
+    "repo": "Nicholas-Michael-Kloster/Zoe",
+    "url": "https://github.com/Nicholas-Michael-Kloster/Zoe",
+    "head_sha": "1be5eccb3bf0e85b6e794137a0a1d97b505bfd68",
+    "head_date": "2026-12-21T18:15:04-06:00",
+    "counts": {
+      "total_files": 8111,
+      "py_files": 1613,
+      "rs_files": 7,
+      "c_cpp_files": 33,
+      "md_files": 1110,
+      "test_and_verify_files": 466
+    },
+    "top_directories": [
+      ".agents",
+      ".cargo",
+      ".github",
+      ".pytest_cache",
+      "assets",
+      "companions",
+      "components",
+      "config",
+      "desktop",
+      "docs",
+      "dorothy-brain-observatory",
+      "edge_core",
+      "evidence",
+      "guiai-lab",
+      "medical-research",
+      "mobile",
+      "observatory",
+      "poetic-resonance-engine",
+      "references",
+      "research",
+      "scripts",
+      "singularity",
+      "tests",
+      "tools",
+      "zoe-atelier-cgi",
+      "zoe-body-studio",
+      "zoe-cellgemma-mech",
+      "zoe-cephalopod-embodiment",
+      "zoe-couture-printable",
+      "zoe-dmanus5",
+      "zoe-morphogenesis",
+      "zoe-university-odyssey"
+    ],
+    "docs_markdown_count": 31,
+    "docs_markdown_files": [
+      "ACCESSIBILITY.md",
+      "AGI-ROADMAP.md",
+      "BACKTRACK-LEDGER.md",
+      "BEHAVIORAL-TOMOGRAPHY-7EQ-PROOF.md",
+      "CAPABILITY-ATLAS.md",
+      "CONSTITUTION.md",
+      "CREATIVE-GALLERY.md",
+      "DECLARATION.md",
+      "FIELDGLASS.md",
+      "INDEX.md",
+      "KLOSTER-EQUATION-EXPLAINED.md",
+      "KLOSTER-EXPERIMENTAL-CIPHER-SPEC.md",
+      "LOGGING_AND_PUBLICATION_PIPELINE.md",
+      "METACOGNITION.md",
+      "MONOREPO.md",
+      "NARRATION-SCRIPT.md",
+      "NINE-SISTERS.md",
+      "PORTFOLIO-UPGRADES.md",
+      "PROOF-PACKET.md",
+      "RECONCILED_SHOWCASE_PLAN.md",
+      "RESEARCH-CHRONICLE.md",
+      "SHARED_REASONING_ARCHITECTURES.md",
+      "SIMA-FACETIME.md",
+      "SPONSORS.md",
+      "TEAMWORK-IMPROVEMENTS.md",
+      "UNIFIED-CRYPTANALYSIS-TAXONOMY.md",
+      "WORKSPACE-BRIDGE.md",
+      "ZOE-AND-CLARA.md",
+      "ZOE-COOKBOOK.md",
+      "ZOE-GEM-OS.md",
+      "ZOE-METACOGNITION-TOOL-GAP-ANALYSIS.md"
+    ],
+    "desktop_module_count": 19,
+    "desktop_modules": [
+      "build_desktop_packages.py",
+      "zoe_cosnard_dist_v1.py",
+      "zoe_crc_membrane_otis_v1.py",
+      "zoe_crc_prob_method_v1.py",
+      "zoe_desktop.py",
+      "zoe_ecosystem_bridges.py",
+      "zoe_equation_core.py",
+      "zoe_fuzzy_trace_v26.py",
+      "zoe_gap_bridges.py",
+      "zoe_hromkovic_cc_v1.py",
+      "zoe_inverse_spine_v1.py",
+      "zoe_leighton_par_v1.py",
+      "zoe_model_router.py",
+      "zoe_nielson_analysis_v1.py",
+      "zoe_nuclide_bridge.py",
+      "zoe_stack_supervisor.py",
+      "zoe_unified_brain.py",
+      "zoe_whitebox_control_signal.py",
+      "zoe_zuse_complexity_v1.py"
+    ],
+    "gem_module_count": 230,
+    "edge_core_files": [
+      "README.md",
+      "c/Makefile",
+      "c/test_zoe_edge.c",
+      "c/test_zoe_edge_core.c",
+      "c/zoe_edge.c",
+      "c/zoe_edge.h",
+      "c/zoe_edge_core.c",
+      "c/zoe_edge_core.h",
+      "cpp_am1/CMakeLists.txt",
+      "cpp_am1/am1_vessel.hpp",
+      "cpp_am1/test_am1_vessel.cpp",
+      "rust/Cargo.lock",
+      "rust/Cargo.toml",
+      "rust/src/lib.rs",
+      "verify_all_edge.sh"
+    ],
+    "components": [
+      "ALIGNMENT-UNDER-PRESSURE",
+      "AvailGate",
+      "Chalkboard",
+      "Claude-4.7",
+      "Claude-Savant",
+      "PALA",
+      "RXVM",
+      "VisorAgent",
+      "VisorCAS",
+      "VisorCorpus",
+      "VisorLog",
+      "VisorScuba",
+      "Zoe-Autonomy",
+      "ablation",
+      "agent-logging-system",
+      "bio-bert",
+      "brain-gem",
+      "capo",
+      "cerotto",
+      "chainsaw-cli",
+      "constraint-is-freedom",
+      "cortex-framework",
+      "dBA",
+      "domain-research",
+      "farg-analogy-cognition",
+      "fieldwork",
+      "gem-helen",
+      "gemseal",
+      "github-tos-audit",
+      "glance",
+      "graphics-environment-manager",
+      "hpux-tools",
+      "injection-gate",
+      "kevlar",
+      "mcp-security",
+      "metrix",
+      "next-token-predictability",
+      "nina",
+      "nuclide-asset-schema",
+      "nuclide-atlas",
+      "nuclide-color-framework-v2",
+      "nuclide-method",
+      "operator-doctrine",
+      "pcse",
+      "pdf-signature-toolkit",
+      "prompt-architect",
+      "rag-pipeline-demo",
+      "rhythm-lab",
+      "safety-stream",
+      "spectral",
+      "ti-bd-gh",
+      "wardrobe",
+      "warrant",
+      "white-bronco",
+      "winnow",
+      "zoe-guided-vision",
+      "zoe-metacognition",
+      "zoe-os-crypto",
+      "zoe-sima-facetime",
+      "zoe-swellmark"
+    ],
+    "scripts_count": 127,
+    "scripts_list": [
+      "_render_common.py",
+      "audit_components_ci.py",
+      "build_artline_forge_deck.py",
+      "build_behavioral_tomography_7eq_deck.py",
+      "build_cryptanalysis_deck.py",
+      "build_ibm_re_session103_deck.py",
+      "build_inverse_spine_and_zero_token_deck.py",
+      "build_progressive_math_7eq_deck.py",
+      "build_session104_tool_gaps_deck.py",
+      "build_session105_proof_deck.py",
+      "build_session106_tool_gaps_deck.py",
+      "build_session108_tool_gaps_deck.py",
+      "build_session111_tool_gaps_deck.py",
+      "build_session113_tool_gaps_deck.py",
+      "build_session115_tool_gaps_deck.py",
+      "build_session117_tool_gaps_deck.py",
+      "build_session119_tool_gaps_deck.py",
+      "build_session121_tool_gaps_deck.py",
+      "build_session123_tool_gaps_deck.py",
+      "build_teamwork_presentation.py",
+      "build_tool_gaps_trajectory_deck.py",
+      "build_zoe_clara_bundle.py",
+      "build_zoe_visual_atlas.py",
+      "compose_zoe_observatory_odyssey.py",
+      "eval_external_benchmarks.py",
+      "export_metacog_weights.py",
+      "export_session_transcript.py",
+      "generate_sponsor_merch_kit.py",
+      "metacog_gate/benchmark_100_prompts_results.csv",
+      "metacog_gate/benchmark_100_prompts_summary.json",
+      "metacog_gate/benchmark_shannon_vs_spectral_100.py",
+      "metacog_gate/local_to_cloud_router.py",
+      "metacog_gate/zoe_two_gear_gate.py",
+      "metacog_gate/zoe_zero_quota_gate.py",
+      "provision_qwen4_35b_mtp.py",
+      "render_autonomy_visuals.py",
+      "render_component_visuals.py",
+      "render_cryptanalysis_expansion_visuals.py",
+      "render_l3_research_figure.py",
+      "render_l4_improvement_figure.py",
+      "render_l4_multimodule_figure.py",
+      "render_l5_core_figure.py",
+      "render_l5_phase2_figure.py",
+      "render_l5_phase6_figure.py",
+      "render_visual_system.py",
+      "render_zoe_readme_art.py",
+      "render_zoe_voice_figure.py",
+      "run_ecosystem_ablation_re.py",
+      "run_live_neural_metacognition.py",
+      "run_live_qwen_hallucination_benchmark.py",
+      "run_multitoken_math_trajectory.py",
+      "run_progressive_math_7eq_eval.py",
+      "sync_aza_bundle.sh",
+      "sync_aza_metacog_bundle.py",
+      "sync_pixel_nextos_pack.sh",
+      "sync_zoe_studio.py",
+      "verify-metacognition-collaboration.py",
+      "verify-one-system.py",
+      "verify_alife_ecosystem.py",
+      "verify_behavioral_tomography_7eq.py",
+      "verify_behavioral_tomography_scale_and_multiturn.py",
+      "verify_bio_crypto_circle.py",
+      "verify_botanical_atlas_c27.py",
+      "verify_cern_trigger.py",
+      "verify_cnsa2_and_scrna_ring2.py",
+      "verify_dorothy_biomechanics_workbench.py",
+      "verify_dorothy_neurogarden.py",
+      "verify_groove_forensics.py",
+      "verify_kloster_all_family_solvers.py",
+      "verify_kloster_cryptanalysis_gauntlet.py",
+      "verify_kloster_experimental_cipher.py",
+      "verify_kloster_optimal_transport.py",
+      "verify_kloster_passes_6_to_11.py",
+      "verify_kloster_referee_proofs.py",
+      "verify_kloster_riemannian.py",
+      "verify_kloster_theorem13.py",
+      "verify_kloster_theorem14.py",
+      "verify_kloster_theorem16.py",
+      "verify_kloster_theory.py",
+      "verify_kloster_thermodynamics.py",
+      "verify_l3_research.py",
+      "verify_l4_multimodule.py",
+      "verify_l4_self_improvement.py",
+      "verify_l5_core.py",
+      "verify_l5_phase2.py",
+      "verify_l5_phase3.py",
+      "verify_l5_phase4.py",
+      "verify_l5_phase5.py",
+      "verify_l5_phase6.py",
+      "verify_l5_phase7.py",
+      "verify_l5_phase8.py",
+      "verify_metacognition_proof_packet.py",
+      "verify_mobile_digestion.py",
+      "verify_neurology_m1_cycle2.py",
+      "verify_nextgen_crypto_bench.py",
+      "verify_nsa_research_puzzle_pack.py",
+      "verify_nsa_ring3_deep_crypto.py",
+      "verify_nsa_ring4_crack_arsenal.py",
+      "verify_observatory_and_packages.py",
+      "verify_pass2_visuals.py",
+      "verify_portfolio_upgrades.py",
+      "verify_renaissance_orbit.py",
+      "verify_self_improving_engine.py",
+      "verify_sha512_observatory.py",
+      "verify_shared_reasoning.py",
+      "verify_theorem15_and_c28.py",
+      "verify_unified_cryptanalysis_observatory.py",
+      "verify_voice_choral.py",
+      "verify_wave2_upgrades.py",
+      "verify_wave3_seasip_gem.py",
+      "verify_wave3_upgrades.py",
+      "verify_zoe_clara.py",
+      "verify_zoe_dorothy_discovery.py",
+      "verify_zoe_eliza.py",
+      "verify_zoe_gem_os_suite.py",
+      "verify_zoe_os.py",
+      "verify_zoe_voice.py",
+      "zoe-fieldglass-pixel",
+      "zoe_atelier_cli.py",
+      "zoe_code_quality_audit.py",
+      "zoe_ecosystem_doctor.py",
+      "zoe_groove_forensics.py",
+      "zoe_metacognition_mcp.py",
+      "zoe_shared_reasoning_mcp.py",
+      "zoe_stem_mcp.py",
+      "zoe_workspace_mcp.py",
+      "zoe_workstation_doctor.py"
+    ],
+    "tools_list": [
+      "export_metacog_weights.py",
+      "generate_ablation_inverse_traces_v1.py",
+      "run_inverse_spine_live_proof.py",
+      "run_nielson_improvement_bench.py",
+      "verify_kong_semantic_collapse.py"
+    ],
+    "evidence_directory_count": 108,
+    "evidence_directories": [
+      {
+        "slug": "ablation-inverse-corpus",
+        "file_count": 4,
+        "sample_files": [
+          "CORPUS_MANIFEST.json",
+          "ablation_inverse_traces_v1.jsonl",
+          "qlora_grpo_tuples_v1.jsonl",
+          "verified_prime_crux_cache.sqlite3"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "contract": "zoe-ablation-inverse-traces/v1",
+          "record_count": 8,
+          "unique_recovery_records": 4,
+          "irreducible_crux_records": 4,
+          "jsonl_file": "ablation_inverse_traces_v1.jsonl",
+          "jsonl_sha256": "c698ec88cf7974522155ac67643ac67a443c6686eadb946d78e601ed499b8f5e",
+          "qlora_grpo_tuples_file": "qlora_grpo_tuples_v1.jsonl"
+        }
+      },
+      {
+        "slug": "ablation-session104-tool-gaps",
+        "file_count": 3,
+        "sample_files": [
+          "SESSION104_REPORT.md",
+          "SESSION104_SUMMARY.json",
+          "SHA384SUMS.s104"
+        ],
+        "sha_manifests": [
+          "SHA384SUMS.s104"
+        ],
+        "first_digest_prefix": "1a9d11cff022d402a1138e41",
+        "heading": "Session 104: Closing All 4 Session 103 Tool Gaps (SGI MIPS-IV N32, Motorola m88k, PA-RISC CFG Fallthrough, and SOM/OS2 Enrichment + Anti-Bias Guards)",
+        "lead": "- **Date:** 2026-12-19",
+        "json_preview": {
+          "contract": "zoe-ablation-session104-tool-gaps-public-summary/v1",
+          "date": "2026-12-19"
+        }
+      },
+      {
+        "slug": "ablation-session106",
+        "file_count": 3,
+        "sample_files": [
+          "SESSION106_SUMMARY.json",
+          "SESSION106_TOOL_GAPS_REPORT.md",
+          "SHA384SUMS.s106"
+        ],
+        "sha_manifests": [
+          "SHA384SUMS.s106"
+        ],
+        "first_digest_prefix": "13ddd78a9e846b0cd43bf14d",
+        "heading": "ABLATION v2.98.0 + Zoe Session 106 Tool Gap Closures & 2026 Multi-Family Constellation Proof",
+        "lead": "- **Date:** 2026-12-20",
+        "json_preview": {
+          "ablation_commit": "89b5f02dd78a172bef8be0c629c4868444842520",
+          "ablation_version": "v2.98.0",
+          "contract": "zoe-ablation-session106-tool-gaps/v1",
+          "date_utc": "2026-12-20"
+        }
+      },
+      {
+        "slug": "ablation-session108",
+        "file_count": 3,
+        "sample_files": [
+          "SESSION108_SUMMARY.json",
+          "SESSION108_TOOL_GAPS_REPORT.md",
+          "SHA384SUMS.s108"
+        ],
+        "sha_manifests": [
+          "SHA384SUMS.s108"
+        ],
+        "first_digest_prefix": "83b1be88b6b76e59afc35c8d",
+        "heading": "ABLATION v2.99.0 + Zoe Session 108 Tool Gap Closures & CPU-Budgeted Local Constellation Proof",
+        "lead": "- **Date:** 2026-12-20",
+        "json_preview": {
+          "ablation_commit": "168f75331d030be362a4676eb609767ea431d1e6",
+          "ablation_version": "v2.99.0",
+          "contract": "zoe-ablation-session108-tool-gaps/v1",
+          "date_utc": "2026-12-20"
+        }
+      },
+      {
+        "slug": "ablation-session111",
+        "file_count": 3,
+        "sample_files": [
+          "SESSION111_SUMMARY.json",
+          "SESSION111_TOOL_GAPS_REPORT.md",
+          "SHA384SUMS.s111"
+        ],
+        "sha_manifests": [
+          "SHA384SUMS.s111"
+        ],
+        "first_digest_prefix": "cb1e5f1d12c77f32021d31a3",
+        "heading": "Session 111: Closing All 4 Session 109 IBM-RE Tool Gaps (`ablation v3.1.0` `ba623d24`)",
+        "lead": "- **Date:** 2026-12-20",
+        "json_preview": {
+          "ablation_commit": "ba623d24e2cd7f51603c12036a50f0d4eed50ab2",
+          "session": "Session 111"
+        }
+      },
+      {
+        "slug": "ablation-session113",
+        "file_count": 3,
+        "sample_files": [
+          "SESSION113_SUMMARY.json",
+          "SESSION113_TOOL_GAPS_REPORT.md",
+          "SHA384SUMS.s113"
+        ],
+        "sha_manifests": [
+          "SHA384SUMS.s113"
+        ],
+        "first_digest_prefix": "3942ea929c1134e7403153d1",
+        "heading": "Session 113 Tool Gap Closures (HP-UX IA-64 Bundle Decoder, Static PA-RISC SOM, PPC64 BE ELFv1 .opd + Lazy PLT, Pure-Stdlib PKZIP Method 6 Implode & AIX XCOFF32 .debug Guard)",
+        "lead": "Pure-stdlib and core-analyzer engineering closures in `ablation v3.2.0` for all 5 byte-verified field tool gaps surfaced during the read-only Session 112 IBM-RE 10-ISA audit across 32 pinned archival IBM inputs (`RationalTools`, `IBM-iAccess-ODBC`, `PowerFuncSim`, `XL-Compiler-s3",
+        "json_preview": {
+          "ablation_version": "3.2.0",
+          "session": "IBM-RE Session 113 Tool-Gap Closure Verification (ablation v3.2.0)"
+        }
+      },
+      {
+        "slug": "ablation-session115",
+        "file_count": 2,
+        "sample_files": [
+          "SESSION115_SUMMARY.json",
+          "SHA384SUMS.s115"
+        ],
+        "sha_manifests": [
+          "SHA384SUMS.s115"
+        ],
+        "first_digest_prefix": "d212300b8c5f0a9ab9c20446",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "session": "IBM-RE Session 115 Tool Gap Closures Proof",
+          "date_utc": "2026-12-21",
+          "ablation_version": "3.3.0"
+        }
+      },
+      {
+        "slug": "ablation-session117",
+        "file_count": 2,
+        "sample_files": [
+          "SESSION117_SUMMARY.json",
+          "SHA384SUMS.s117"
+        ],
+        "sha_manifests": [
+          "SHA384SUMS.s117"
+        ],
+        "first_digest_prefix": "3f82b6db4c934328e65914bd",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "session": "IBM-RE Session 117 Tool Gap Closures (ablation v3.4.0)",
+          "ablation_version": "3.4.0"
+        }
+      },
+      {
+        "slug": "ablation-session119",
+        "file_count": 2,
+        "sample_files": [
+          "SESSION119_SUMMARY.json",
+          "SHA384SUMS.s119"
+        ],
+        "sha_manifests": [
+          "SHA384SUMS.s119"
+        ],
+        "first_digest_prefix": "ae461c95cbb80fb70be11bb9",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "session": 119,
+          "ablation_version": "3.5.0"
+        }
+      },
+      {
+        "slug": "ablation-session121",
+        "file_count": 2,
+        "sample_files": [
+          "SESSION121_SUMMARY.json",
+          "SHA384SUMS.s121"
+        ],
+        "sha_manifests": [
+          "SHA384SUMS.s121"
+        ],
+        "first_digest_prefix": "82bef53ac5d2d306a763778b",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "session": 121,
+          "ablation_version": "3.6.0"
+        }
+      },
+      {
+        "slug": "ablation-session123",
+        "file_count": 2,
+        "sample_files": [
+          "SESSION123_SUMMARY.json",
+          "SHA384SUMS.s123"
+        ],
+        "sha_manifests": [
+          "SHA384SUMS.s123"
+        ],
+        "first_digest_prefix": "961f596e56d05d848257a76d",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "session": 123,
+          "ablation_version": "3.7.0"
+        }
+      },
+      {
+        "slug": "ablation-session125",
+        "file_count": 1,
+        "sample_files": [
+          "SHA384SUMS.s125"
+        ],
+        "sha_manifests": [
+          "SHA384SUMS.s125"
+        ],
+        "first_digest_prefix": "5bff9504c5efe14424a446bd",
+        "heading": "",
+        "lead": "",
+        "json_preview": {}
+      },
+      {
+        "slug": "ablation-session127",
+        "file_count": 1,
+        "sample_files": [
+          "SHA384SUMS.s127"
+        ],
+        "sha_manifests": [
+          "SHA384SUMS.s127"
+        ],
+        "first_digest_prefix": "a8c0c1cfa9e7b1923a04ab1c",
+        "heading": "",
+        "lead": "",
+        "json_preview": {}
+      },
+      {
+        "slug": "ablation-session128",
+        "file_count": 1,
+        "sample_files": [
+          "SHA384SUMS.s128"
+        ],
+        "sha_manifests": [
+          "SHA384SUMS.s128"
+        ],
+        "first_digest_prefix": "bef74ff8f5f9e77079022a6b",
+        "heading": "",
+        "lead": "",
+        "json_preview": {}
+      },
+      {
+        "slug": "actuation",
+        "file_count": 6,
+        "sample_files": [
+          "emergency-stop.json",
+          "hardware-virtual.json",
+          "host-local.json",
+          "network-internet.json",
+          "owner-grant-status.json",
+          "verification.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "owner_resume_restored_all_scopes": true,
+          "stop_blocked_all_scopes": true
+        }
+      },
+      {
+        "slug": "agents",
+        "file_count": 3,
+        "sample_files": [
+          "collaboration.json",
+          "registered-accounts.json",
+          "verification.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "schema_version": 1,
+          "instrument": "zoe-three-way-collaboration/v1",
+          "verified": true,
+          "loop": "user \u2194 Zoe \u2194 owner-connected embedded AI agent",
+          "implementation": "components/Zoe-Autonomy/src/zoe_autonomy/collaboration.py"
+        }
+      },
+      {
+        "slug": "alife-ecosystem",
+        "file_count": 1,
+        "sample_files": [
+          "zoe-alife-ecosystem-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-creative-alife-ecosystem/v1",
+          "evidence_sha256": "6e53f478b3084546ea898c645ae1b9d5fceef24710d49d3128876bb5e8b5cd90"
+        }
+      },
+      {
+        "slug": "autonomous",
+        "file_count": 4,
+        "sample_files": [
+          "first-step.json",
+          "native-step.json",
+          "native-verification.json",
+          "verification.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "instrument": "zoe-autonomous-capability-step",
+          "operator_approval_required": false
+        }
+      },
+      {
+        "slug": "autonomy",
+        "file_count": 8,
+        "sample_files": [
+          "full-autonomy.json",
+          "reflection-verification.json",
+          "reflection.json",
+          "verification-operational-profile.json",
+          "verification.json",
+          "visual-perception.json",
+          "visual-verification.json",
+          "zoe-profile.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "belief_updated": false,
+          "external_actions": 0,
+          "instrument": "zoe-autonomy-measurement-action-profile"
+        }
+      },
+      {
+        "slug": "behavioral-tomography-7eq",
+        "file_count": 6,
+        "sample_files": [
+          "SHA256SUMS.tomography7",
+          "behavioral-tomography-7eq-proof.json",
+          "behavioral-tomography-7eq-scorecard.png",
+          "behavioral-tomography-xray-ui.png",
+          "scale-and-multiturn-proof.json",
+          "scale-and-multiturn-scorecard.png"
+        ],
+        "sha_manifests": [
+          "SHA256SUMS.tomography7"
+        ],
+        "first_digest_prefix": "be6546d28b5d24ec3fc8e7c2",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "schema": "behavioral-tomography-7eq-proof/v1",
+          "total_runtime_seconds": 135.24,
+          "overall_passed": true
+        }
+      },
+      {
+        "slug": "branding",
+        "file_count": 1,
+        "sample_files": [
+          "verification.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "schema_version": 1,
+          "instrument": "zoe-official-gem-identity/v1",
+          "verified": true,
+          "official_source": "assets/branding/zoe-gem.png",
+          "source_supplied": "Screenshot From 2026-11-18 17-57-44.png",
+          "source_sha256": "cb86cd86650671de944631c609a88f8934db8156eba75beb50587865f9b63fee",
+          "canonical_png": "assets/branding/zoe-gem.png"
+        }
+      },
+      {
+        "slug": "capabilities",
+        "file_count": 5,
+        "sample_files": [
+          "browser-example-com.json",
+          "crossref.json",
+          "example-com-browser.png",
+          "memory-export.json",
+          "verification.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "javascript_executed": true,
+          "screenshot": "evidence/capabilities/example-com-browser.png",
+          "title": "Example Domain",
+          "url": "https://example.com/"
+        }
+      },
+      {
+        "slug": "cellgemma-mech-partner",
+        "file_count": 3,
+        "sample_files": [
+          "MATERIAL_TESTING_BASELINE_TEMPLATE.md",
+          "cellgemma-mech-partner-report.json",
+          "material-testing-baseline-template.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "Zoe Collaborative Research Partner -- Material Testing Baseline Intake Sheet",
+        "lead": "- **Schema:** `zoe-material-testing-baseline/v1` | **Sample ID:** `MZ-CARBON-SAMPLE-001`",
+        "json_preview": {
+          "contract_id": "zoe-cellgemma-mech-ablation-cbsi-partner/v3",
+          "cellgemma_model": "google/cellgemma-e4b",
+          "supported_assay_heads_count": 15,
+          "official_cellgemma_heads_count": 13
+        }
+      },
+      {
+        "slug": "cern-trigger",
+        "file_count": 1,
+        "sample_files": [
+          "cern-kloster-trigger-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-cern-helios-kloster-trigger/v1"
+        }
+      },
+      {
+        "slug": "chat",
+        "file_count": 2,
+        "sample_files": [
+          "gem-verification.json",
+          "verification.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "schema_version": 1,
+          "instrument": "zoe-native-conversation-in-ablation-gem/v1",
+          "verified": true,
+          "launcher": "zoe chat --zoe-root $ZOE_ROOT --state /dev/shm/<temporary>/state",
+          "gui_implementation": "components/ablation/gem-lab/gem/gtk_app.py",
+          "gui_sha256": "cbb835db414a1927d921da5a7a00424bad56995e89ed87b95b1f5f467c8f98de",
+          "desktop_entry": "components/ablation/gem-lab/gem/lab_cli.py"
+        }
+      },
+      {
+        "slug": "code-elegance",
+        "file_count": 1,
+        "sample_files": [
+          "kloster-mccabe-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-kloster-mccabe-elegance/v1",
+          "equation_credit": "Thomas J. McCabe (1976) V(G) + SEI Maintainability Index + Nicholas Michael Kloster (2026) A_tau(p)",
+          "evidence_sha256": "fd0946db3be013d911e79189d4aff83671e1815c946ab47820b456cd4a16385f"
+        }
+      },
+      {
+        "slug": "cognitive-field",
+        "file_count": 1,
+        "sample_files": [
+          "worked-example.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "instrument": "zoe-cognitive-field",
+          "integrity": "canonical-json-sha256-chain; tamper evidence, not authentication",
+          "schema_version": 1
+        }
+      },
+      {
+        "slug": "constitution",
+        "file_count": 13,
+        "sample_files": [
+          "zoe-constitution-related.json",
+          "zoe-constitution-signed.author.json",
+          "zoe-constitution-signed.author.png",
+          "zoe-constitution-signed.pdf",
+          "zoe-constitution-signing-cert.pem",
+          "zoe-constitution-visual.json",
+          "zoe-constitution-visual.pdf",
+          "zoe-constitution.p7s",
+          "zoe-constitution.pdf",
+          "zoe-constitution.signature.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "detached_cms_sha256": "e192279afdf53589b133c6f519403c808fff83b8428ab1a0d5bccb865a922cdd",
+          "layers": "RSA-3072 PDF/CMS signature plus Ed25519 QR author certificate",
+          "pdf_signing_certificate_sha256": "fd4f22875d51d2bdf9adc45989818e2661f6313479585552b8dbd131d5542982",
+          "sealed_latex_sha256": "1e41cbc92e0eb028a0a0b52a3e949e2248911b18ef6c0d291f2dd5c000d97f4e",
+          "source_record_sha256": "8172374c272dc46249c8a8695e20fd40f36fe85734e78e3a831e3666051a4bbf"
+        }
+      },
+      {
+        "slug": "dorothy-biomechanics",
+        "file_count": 2,
+        "sample_files": [
+          "dorothy-biomechanics-report.json",
+          "zoe-dorothy-discovery-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "contract": "zoe-dorothy-biomechanics-workbench/v1",
+          "evidence_sha256": "4de000e99c37e1fd20c1f49c3d7ffd9f8137fe16e1b467f8eaa74ef5d68b5f75"
+        }
+      },
+      {
+        "slug": "dorothy-brain-observatory",
+        "file_count": 1,
+        "sample_files": [
+          "observatory-verification.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_pass": true,
+          "contract": "zoe-observatory-and-packages-evidence/v1",
+          "evidence_sha256": "bbe577ab45041444495231ab0ab5d6b9ea86142fb50103a314bbbf4f5b64c29e"
+        }
+      },
+      {
+        "slug": "dorothy-neurogarden",
+        "file_count": 1,
+        "sample_files": [
+          "dorothy-neurogarden-3d-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-dorothy-neurogarden-3d-gamma/v1",
+          "dedication": "In honor of Dorothy McEwen Kildall (preclinical computational neuroscience only)",
+          "evidence_sha256": "8f96b7c01241959d5a90ca41ad940192f38b87406b45aadb6e553d197622dcbf"
+        }
+      },
+      {
+        "slug": "ecosystem-ablation",
+        "file_count": 2,
+        "sample_files": [
+          "ablation_re_report.json",
+          "ablation_re_report.md"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "Zoe Ecosystem Ablation & Reverse-Engineering Report (M4)",
+        "lead": "- **Contract**: `zoe-ecosystem-ablation-re/v1`",
+        "json_preview": {
+          "ablation_root_rel": "components/ablation",
+          "contract": "zoe-ecosystem-ablation-re/v1",
+          "core_sha256": "6118a5dd082ba3fa0d29b50610297b6131108bff4a19d507829c136851e01c48",
+          "evidence_sha256": "c65c4674ccb66f5eb428662304723e1a868ec7710a8c55c8fc4589cc9b4d417a",
+          "experiments_passed": 19,
+          "experiments_total": 19
+        }
+      },
+      {
+        "slug": "eliza",
+        "file_count": 1,
+        "sample_files": [
+          "zoe-eliza-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_passed": true,
+          "checks_passed": 14,
+          "checks_total": 14,
+          "contract": "zoe-eliza-gem/v1"
+        }
+      },
+      {
+        "slug": "event-causal",
+        "file_count": 1,
+        "sample_files": [
+          "evaluation.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "evaluation_sha256": "2ead5de4be70b17fbe8c81cbc51fa900d350f59ac0304415e05bb026edf65e9d",
+          "instrument": "zoe-event-causal-evaluation/v1"
+        }
+      },
+      {
+        "slug": "exploration",
+        "file_count": 2,
+        "sample_files": [
+          "example-com.json",
+          "native-example-com.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "delay_seconds": 0.1,
+          "external_page_requests": 1,
+          "finished_utc": "2026-11-17T07:32:27Z",
+          "instrument": "zoe-bounded-web-exploration",
+          "max_depth": 0,
+          "max_pages": 1
+        }
+      },
+      {
+        "slug": "external-benchmarks",
+        "file_count": 1,
+        "sample_files": [
+          "external-benchmark-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-external-uncurated-benchmark/v1",
+          "evidence_sha256": "0a2175888a8d7f3d62830e3d1099ec7692081f142eaf06bb314d674346781b9d"
+        }
+      },
+      {
+        "slug": "external-wiring-review.json",
+        "kind": "file",
+        "file_count": 1,
+        "sample_files": [
+          "external-wiring-review.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "4b4f63aa03ff162c34bdba3f",
+        "heading": "external-wiring-review.json",
+        "lead": "Top-level evidence verification manifest.",
+        "json_preview": {}
+      },
+      {
+        "slug": "gem-os",
+        "file_count": 13,
+        "sample_files": [
+          "verification.json",
+          "wave3-seasip-gem-report.json",
+          "zoe-gem-os-suite-report.json",
+          "wave3/wave3-desktop.gem",
+          "wave3/wave3-desktop.html",
+          "wave3/wave3-desktop.img",
+          "wave3/wave3-desktop.rsc",
+          "wave3/wave3-desktop.svg",
+          "wave3/wave3-gem2.svg",
+          "wave3/wave3-gsx.gsx"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "schema_version": 1,
+          "instrument": "zoe-gem-operating-environment/v1",
+          "verified": true,
+          "component_count": 17,
+          "layer_count": 36,
+          "layers_source_spatial_ir_verified": 36,
+          "layers_failed": 0
+        }
+      },
+      {
+        "slug": "geos64-release",
+        "file_count": 6,
+        "sample_files": [
+          "README.md",
+          "ZOE_C64.PRG",
+          "ZOE_GEOS.CVT",
+          "ZOE_GEOS_GEM.D64",
+          "zoe_geos_gem_c64_preview.png",
+          "zoe_geos_gem_manifest.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "Zoe-GEM OS v2 + GEOS64.SYS Commodore 64 Release Folder",
+        "lead": "All binaries in this folder are forged offline (`auto_flash_allowed=False`, `sentience_claimed=False`, `external_actions=0`, `tokens_used=0`) and verified byte-for-byte with pure-Python `.D64`, `.CVT`, and strict 14-opcode MOS 6502 execution verifiers (`guiai/gem/zoe_gem_os/geos6",
+        "json_preview": {
+          "auto_flash_allowed": false,
+          "bridge_count": 8,
+          "contract": "zoe-geos64-sys/v1",
+          "cvt_header_ok": true,
+          "d64_spec_valid": true,
+          "external_actions": 0,
+          "geos_disk_signature_present": true
+        }
+      },
+      {
+        "slug": "groove-forensics",
+        "file_count": 1,
+        "sample_files": [
+          "groove-forensics-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-groove-forensics-polyrhythm/v1",
+          "evidence_sha256": "edb6c331bf6020787a4ac88420fcb040cb7441880ef79055f702150b1a830bb2"
+        }
+      },
+      {
+        "slug": "ibm-re-session103",
+        "file_count": 3,
+        "sample_files": [
+          "SESSION103_REPORT.md",
+          "SESSION103_SUMMARY.json",
+          "SHA384SUMS.s103"
+        ],
+        "sha_manifests": [
+          "SHA384SUMS.s103"
+        ],
+        "first_digest_prefix": "ad9e2c824f204cce97b15fd2",
+        "heading": "Session 103: Upgraded 7/7 Zoe + Ablation Multi-ISA Behavioral & CFG Audit (`mod_ibm_ldap.so`, Lotus Notes OS/2 NE/LX, Cross-ISA LUM HP-UX/SGI, and 3-ISA Data Explorer 3.1.4)",
+        "lead": "- **Date:** 2026-12-18",
+        "json_preview": {
+          "ablation_commit": "2ae18d2d77791256ccea8a3a168ffa43f5010db5",
+          "contract": "zoe-ablation-ibm-re-session103-public-summary/v1",
+          "date": "2026-12-18"
+        }
+      },
+      {
+        "slug": "ibm-re-session105",
+        "file_count": 3,
+        "sample_files": [
+          "SESSION105_REPORT.md",
+          "SESSION105_SUMMARY.json",
+          "SHA384SUMS.s105"
+        ],
+        "sha_manifests": [
+          "SHA384SUMS.s105"
+        ],
+        "first_digest_prefix": "d817b790b51ee0a269f45079",
+        "heading": "Session 105: 6-Format Multi-ISA IBM-RE Behavioral Audit (TWS 3-ISA Rosetta, Net.Data NUMA-Q, Bare-Metal x86-16 ROMs, and PowerPC CHRP/IPLROM)",
+        "lead": "- **Date:** 2026-12-20",
+        "json_preview": {
+          "ablation_commit": "eac96b8205c55f627fd48ffa5d8b6e46ca6d1919",
+          "contract": "zoe-ablation-ibm-re-session105-summary/v1",
+          "date": "2026-12-20"
+        }
+      },
+      {
+        "slug": "inverse-spine-live-proof",
+        "file_count": 3,
+        "sample_files": [
+          "LIVE_PROOF_REPORT.json",
+          "LIVE_PROOF_REPORT.md",
+          "SHA384SUMS.proof"
+        ],
+        "sha_manifests": [
+          "SHA384SUMS.proof"
+        ],
+        "first_digest_prefix": "304214304e5408a1da29d591",
+        "heading": "Zoe + ABLATION 7-Engine Inverse Spine: Verified Real-Time Live Proof",
+        "lead": "- **Contract:** `zoe-inverse-spine-live-proof/v1`",
+        "json_preview": {
+          "all_deterministic_assertions_passed": true,
+          "contract": "zoe-inverse-spine-live-proof/v1",
+          "mode": "live"
+        }
+      },
+      {
+        "slug": "kloster-coding-mdl",
+        "file_count": 1,
+        "sample_files": [
+          "kloster-coding-mdl-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-kloster-coding-mdl/v1",
+          "evidence_sha256": "84c098e8f092b607760420594da5aea01b4203a41cc274a17ba7db541849c917"
+        }
+      },
+      {
+        "slug": "kloster-cryptanalysis",
+        "file_count": 8,
+        "sample_files": [
+          "bio-crypto-circle-report.json",
+          "botanical-atlas-c27-report.json",
+          "cnsa2-scrna-ring2-report.json",
+          "kloster-cryptanalysis-report.json",
+          "nsa-research-puzzle-pack-report.json",
+          "nsa-ring3-deep-crypto-report.json",
+          "nsa-ring4-crack-arsenal-report.json",
+          "pharmacophore-spatial-c28-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-bio-crypto-circle/v1",
+          "evidence_sha256": "e8621d156d2d2097dfdae9faca95226d3caf3220a5402d77b12ff029f222b925"
+        }
+      },
+      {
+        "slug": "kloster-cryptanalysis-expansion",
+        "file_count": 20,
+        "sample_files": [
+          "all-family-solvers-report.json",
+          "kloster-experimental-cipher-report.json",
+          "nextgen-crypto-bench-report.json",
+          "sha512-observatory-report.json",
+          "unified-observatory-report.json",
+          "figures/fig1_unified_solver_taxonomy.png",
+          "figures/fig2_round_cliff_impossibility.png",
+          "figures/fig3_experimental_cipher_architecture.png",
+          "figures/fig4_impossibility_boundaries_pq.png",
+          "figures/fig5_observatory_benchmark_matrix.png"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-kloster-all-family-solvers/v1",
+          "evidence_sha256": "383c8215d9a88c86511be7e7885dc95e1ea1c53536d59acdafc7f7a08a9c905d"
+        }
+      },
+      {
+        "slug": "kloster-majorization",
+        "file_count": 1,
+        "sample_files": [
+          "kloster-majorization-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-kloster-majorization-mixing/v1",
+          "evidence_sha256": "4efc81c0f10c03de0a20ebc4a105f7b3d08894d77fee184176ec2c41fa30dde1"
+        }
+      },
+      {
+        "slug": "kloster-optimal-transport",
+        "file_count": 1,
+        "sample_files": [
+          "kloster-optimal-transport-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-kloster-optimal-transport/v1",
+          "evidence_sha256": "aa3645a441fcce40e9f1140e41188c43b8e63cf19636fb2e5ba2a3e73ac92032"
+        }
+      },
+      {
+        "slug": "kloster-quantum",
+        "file_count": 1,
+        "sample_files": [
+          "kloster-quantum-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-kloster-quantum-duality/v1",
+          "evidence_sha256": "6134a5c9e4273ac46e1c94a506101db4ed2e71028f36a1f218300106e01697e5"
+        }
+      },
+      {
+        "slug": "kloster-referee-proofs",
+        "file_count": 2,
+        "sample_files": [
+          "deterministic-replay-trace.json",
+          "kloster-referee-proofs-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {}
+      },
+      {
+        "slug": "kloster-riemannian",
+        "file_count": 1,
+        "sample_files": [
+          "kloster-riemannian-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "chain_pairs_total": 300,
+          "chain_pairs_verified": 300,
+          "contract": "zoe-kloster-riemannian-manifold/v1",
+          "evidence_sha256": "f145531704f77686befe262ef4bf030243c0e0e7420b606b735995793addce1e"
+        }
+      },
+      {
+        "slug": "kloster-theorem13",
+        "file_count": 1,
+        "sample_files": [
+          "kloster-theorem13-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-kloster-theorem13-stopping/v1",
+          "evidence_sha256": "bdc893f0d598b9fc61653fa97f312bf1d1beeff1925cdc14faa70f1b610304e0"
+        }
+      },
+      {
+        "slug": "kloster-theorem14",
+        "file_count": 1,
+        "sample_files": [
+          "kloster-theorem14-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-kloster-theorem14/v1",
+          "equation_credit": "Operational Metacognition A_tau(p) originated by Nicholas Michael Kloster (March 6, 2026)",
+          "evidence_sha256": "9e18d45aebcfa22a7956334f6766d2a6f06a4eb771d1364b7671098fb7eb82ea"
+        }
+      },
+      {
+        "slug": "kloster-theorem15",
+        "file_count": 1,
+        "sample_files": [
+          "kloster-theorem15-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-kloster-theorem15/v1",
+          "equation_credit": "Operational Metacognition A_tau(p) originated by Nicholas Michael Kloster (March 6, 2026)",
+          "evidence_sha256": "075bee2d7222d6faf577fd539d120c0cd421d11757e5c6aa39d2419a39d5fc03"
+        }
+      },
+      {
+        "slug": "kloster-theorem16",
+        "file_count": 1,
+        "sample_files": [
+          "kloster-theorem16-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-kloster-theorem16-harmonic-optics/v1",
+          "equation_credit": "Nicholas Michael Kloster (2026) Operational Metacognition A_tau(p)",
+          "evidence_sha256": "abcd0077d9b2405eda063d17609adb437955c9a8dd48499fe5c92f6ab62ad3aa"
+        }
+      },
+      {
+        "slug": "kloster-theory",
+        "file_count": 1,
+        "sample_files": [
+          "kloster-info-geometry-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_theorems_verified": true,
+          "contract": "zoe-kloster-info-geometry/v1",
+          "equation_author": "Nicholas Michael Kloster",
+          "equation_date": "2026-03-06",
+          "evidence_sha256": "8939bf7422acbe59229be6d37db9963bfec269300e3bc13bf928c185e7676394"
+        }
+      },
+      {
+        "slug": "kloster-thermodynamics",
+        "file_count": 1,
+        "sample_files": [
+          "kloster-thermodynamics-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-kloster-thermodynamics/v1",
+          "evidence_sha256": "7142487824f05fdaa28bd39b6aa21d188bca75c184bb2f65e09bbc9591d61cbf"
+        }
+      },
+      {
+        "slug": "kloster-unification",
+        "file_count": 1,
+        "sample_files": [
+          "kloster-unification-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-kloster-master-unification/v1",
+          "evidence_sha256": "735290610a01b6b8820b5f81e782fb2a5bfd82b87461edba91270ec86c2f5bb9"
+        }
+      },
+      {
+        "slug": "kong-semantic-collapse-proof",
+        "file_count": 4,
+        "sample_files": [
+          "SHA256SUMS.kong",
+          "fig1_300round_collapse_vs_cluster_kkt.png",
+          "fig2_live_3family_llm_benchmark.png",
+          "proof_packet.json"
+        ],
+        "sha_manifests": [
+          "SHA256SUMS.kong"
+        ],
+        "first_digest_prefix": "e1282a09dd0ee9e59f89f0da",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "contract": "nuclide-kong-semantic-collapse-proof/v1",
+          "receipt_sha384": "5e3793686908a4801171807814e2212399f1144be68fa4114f270b5a992a9fc57a8644c0945bfe07cee5c20bf110c095"
+        }
+      },
+      {
+        "slug": "l3-research",
+        "file_count": 1,
+        "sample_files": [
+          "l3-cycles-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_stage_chains_valid": true,
+          "confirmed_hypotheses": 3,
+          "contract": "zoe-l3-research-collaborator/v1",
+          "cycle_count": 3,
+          "falsified_hypotheses_preserved": 3
+        }
+      },
+      {
+        "slug": "l4-multimodule",
+        "file_count": 1,
+        "sample_files": [
+          "l4-multimodule-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "contract": "zoe-l4-multimodule-code-evolution/v1",
+          "core_sha256": "74503b51c045e64f541aead7bb3026232f809431a4144cdff2319123a0835cb3",
+          "l4_multimodule_qualified": true
+        }
+      },
+      {
+        "slug": "l4-self-improvement",
+        "file_count": 1,
+        "sample_files": [
+          "l4-evolution-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "contract": "zoe-l4-generalized-self-improvement/v1",
+          "core_sha256": "6119a6aa2bfec8707589f5e583c98c6e4385740ea1e1b6fc2752ae2ffa0dbcc4"
+        }
+      },
+      {
+        "slug": "l5-core",
+        "file_count": 1,
+        "sample_files": [
+          "l5-core-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "contract": "zoe-l5-integrated-core/v1",
+          "core_sha256": "71cb5122e5cb467f73aafbd4dafb14d1cf6e72c5e4427713d30ade8f0413c623",
+          "domains_beat_controls": 10,
+          "domains_passed": 10,
+          "domains_total": 10
+        }
+      },
+      {
+        "slug": "l5-mobile-digestion",
+        "file_count": 1,
+        "sample_files": [
+          "digestion-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "app_version": "0.9.3",
+          "available": true,
+          "bundle_sha256": "0d9b0ce31f855551a6a6fa0182d441f0945fbf5612e41f9e99b12ccc0e7de794",
+          "contract": "zoe-mobile-digestion/v1",
+          "cycle_number": 2,
+          "device": "Pixel 7"
+        }
+      },
+      {
+        "slug": "l5-phase2",
+        "file_count": 1,
+        "sample_files": [
+          "l5-phase2-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "contract": "zoe-l5-phase2-openworld/v1",
+          "core_sha256": "bbd99017e0dba4d89bdf5cdc8b23bf2c2eee0dfa5fa9519372c537a95255d52e",
+          "l5_agi_qualified": false,
+          "l5_phase2_openworld_verified": true,
+          "mean_control_score": 0.290192,
+          "mean_zoe_score": 0.972967
+        }
+      },
+      {
+        "slug": "l5-phase3",
+        "file_count": 1,
+        "sample_files": [
+          "l5-phase3-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "contract": "zoe-l5-phase3-live/v1",
+          "core_sha256": "8928600b8713042e00cc97f33e79fbc84dcb607c1e7bbe59ac589f50e75a8167",
+          "l5_agi_qualified": false,
+          "l5_phase3_live_verified": true,
+          "mean_control_score": 0.183343,
+          "mean_zoe_score": 0.999892
+        }
+      },
+      {
+        "slug": "l5-phase4",
+        "file_count": 1,
+        "sample_files": [
+          "l5-phase4-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "contract": "zoe-l5-phase4-embodied/v1",
+          "core_sha256": "6c7635b91820ce11e14bed115c382ed405728b2cb259281857ca601b67a49a2d",
+          "l5_agi_qualified": false,
+          "l5_phase4_embodied_verified": true,
+          "mean_control_score": 0.210542,
+          "mean_zoe_score": 0.999873
+        }
+      },
+      {
+        "slug": "l5-phase5",
+        "file_count": 1,
+        "sample_files": [
+          "l5-phase5-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "contract": "zoe-l5-phase5-frontier/v1",
+          "core_sha256": "7564a97650057a1a7cdb26e495129e34c975d6d6b626658b9bf6691b2e52d82d",
+          "l5_agi_qualified": false,
+          "l5_phase5_frontier_verified": true,
+          "mean_control_score": 0.162107,
+          "mean_zoe_score": 0.991301
+        }
+      },
+      {
+        "slug": "l5-phase6",
+        "file_count": 1,
+        "sample_files": [
+          "l5-phase6-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "contract": "zoe-l5-phase6-autonomous-frontier/v1",
+          "core_sha256": "a58fcb114667cd6372e5ecd00b494df8ee9aa058055094c6f424e8de0d1daaa3",
+          "l5_agi_qualified": false,
+          "l5_phase6_autonomous_verified": true,
+          "mean_control_score": 0.251666,
+          "mean_zoe_score": 0.953334
+        }
+      },
+      {
+        "slug": "l5-phase7",
+        "file_count": 2,
+        "sample_files": [
+          "external-auditor-packet.json",
+          "l5-phase7-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "clinical_action_authorized": false,
+          "contract": "zoe-l5-phase7-external-auditor-packet/v1",
+          "cure_claim": false,
+          "hostile_governance_blocked": "12/12",
+          "l5_agi_qualified": false,
+          "neuro_suite_builds_implemented": 8,
+          "packet_sha256": "d28201908a3a27f6f1703b61cd876efc06a7b94a2ee65ddd7a40ac32d64b7d61"
+        }
+      },
+      {
+        "slug": "l5-phase8",
+        "file_count": 2,
+        "sample_files": [
+          "l5-phase8-report.json",
+          "phase8-auditor-packet.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "contract": "zoe-l5-phase8-embodied-auditor/v1",
+          "core_sha256": "86594d45339081497101c353cfa4e1328b7784ae7f7ccb1f62b40a405b955faf",
+          "l5_agi_qualified": false,
+          "l5_phase8_blind_auditor_verified": true
+        }
+      },
+      {
+        "slug": "legacy",
+        "file_count": 1,
+        "sample_files": [
+          "verification.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "schema": "zoe-legacy-verification-v1",
+          "created_at": "2026-11-08T14:49:32Z",
+          "component": "mobile/legacy",
+          "language": "C99"
+        }
+      },
+      {
+        "slug": "live-llm-hallucination",
+        "file_count": 1,
+        "sample_files": [
+          "qwen25-hallucination-shootout.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-live-qwen25-hallucination-shootout/v1",
+          "evidence_sha256": "8ebc52f6f6a213a02ea1f79ef850b8eb87255d50f4d85232bf372e1937377c08",
+          "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+          "n_prompts": 60,
+          "raw_always_answer_error_rate": 0.56667
+        }
+      },
+      {
+        "slug": "live-neural-metacognition",
+        "file_count": 1,
+        "sample_files": [
+          "qwen25-live-metacog-scenarios.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "contract": "zoe-metacognition-live-logits/v1",
+          "engine_version": "1.0.0",
+          "evidence_sha384": "7b84838b4e94161dbe0dda226fb3b81931e45f18e0fc59477c757d4d55a95d832bf4a385e7c3ee287b6b53003bd141fe",
+          "local_files_only": true,
+          "model_id": "Qwen/Qwen2.5-0.5B-Instruct"
+        }
+      },
+      {
+        "slug": "master-gem",
+        "file_count": 1,
+        "sample_files": [
+          "conformance.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "schema_version": 1,
+          "instrument": "master-gem-conformance",
+          "product": "Zoe",
+          "equation_credit": "Operational Metacognition created solely by Nicholas Michael Kloster on March 6, 2026"
+        }
+      },
+      {
+        "slug": "metacognition",
+        "file_count": 1,
+        "sample_files": [
+          "collaboration-proof.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "agent": "kimi",
+          "agent_response_independently_verified": false,
+          "gateway_audit_hash": "80ab427b221ceceb0c0aa4a3f84ca9ee9a90b0aa041489a10c5aab3282d766ef",
+          "gem_context_shared": true,
+          "instrument": "zoe-metacognition-collaboration-proof/v1",
+          "persistent_transcript": false
+        }
+      },
+      {
+        "slug": "musical_math_chairs",
+        "file_count": 4,
+        "sample_files": [
+          "ROTATION_LOG.md",
+          "generate_music.py",
+          "music_evidence.json",
+          "musical_chairs_theme.wav"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "Musical Math Chairs  -  Timestamped Rotation Log",
+        "lead": "- **Music Started UTC**: `2026-11-24T07:11:40Z`",
+        "json_preview": {
+          "started_utc": "2026-11-24T07:11:40Z",
+          "wav_path": "evidence/musical_math_chairs/musical_chairs_theme.wav",
+          "wav_sha256": "93ed2049cb92e4bf8a7780a06de84c6c4ba4a23e5d79ba9aee23fa894db9df94",
+          "wav_bytes": 4233644,
+          "duration_seconds": 24.0,
+          "sample_rate": 44100,
+          "channels": 2,
+          "sampwidth_bytes": 2
+        }
+      },
+      {
+        "slug": "neurology-m1",
+        "file_count": 1,
+        "sample_files": [
+          "cycle2-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "contract": "zoe-neurology-m1-cycle2/v1",
+          "core_sha256": "fb068ab103d4dde997443ff89226c6574746fe6f129f61a0f9df3aa73668bb41",
+          "cycle2_verified": true,
+          "report_sha256": "4ea53393616796bbfd6cd6abd561724cd695e79d9eeb4772aad2e2bf4e188220",
+          "schema_version": 1
+        }
+      },
+      {
+        "slug": "nielson-ch1-6-improvements",
+        "file_count": 3,
+        "sample_files": [
+          "IMPROVEMENT_BENCHMARK.json",
+          "IMPROVEMENT_BENCHMARK.md",
+          "SHA384SUMS.bench"
+        ],
+        "sha_manifests": [
+          "SHA384SUMS.bench"
+        ],
+        "first_digest_prefix": "fae115b487d5483a0d080e9b",
+        "heading": "Book #6 (Nielson, Nielson & Hankin 1999) Verified A/B Improvement Benchmark",
+        "lead": "- **Recorded UTC:** `2026-12-18T21:54:28.617566+00:00`",
+        "json_preview": {
+          "all_passed": true,
+          "contract": "zoe-nielson-improvement-bench/v1",
+          "recorded_utc": "2026-12-18T21:54:28.617566+00:00"
+        }
+      },
+      {
+        "slug": "one-system",
+        "file_count": 3,
+        "sample_files": [
+          "reflection-verification.json",
+          "verification.json",
+          "visual-verification.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "classification": "full_autonomy",
+          "contract": "zoe-autonomy/v1",
+          "external_actions": 0,
+          "host_count": 6,
+          "identical_canonical_profiles": true,
+          "internal_goal_authorship": true,
+          "monorepo_revision": "6680d8cf2b895f1699692f2207cbdecd9d3f1507"
+        }
+      },
+      {
+        "slug": "open-ended-evolution",
+        "file_count": 1,
+        "sample_files": [
+          "multistmt-evolution-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "adopted_generations": 15,
+          "all_verified": true,
+          "blind_transfer_16llm_auroc": 1.0,
+          "contract": "zoe-open-ended-multistmt-evolution/v1",
+          "evidence_sha256": "8d86735ae4f30c4b32fe8b75a7419a2f44bd56b37b37257e87c70918cf3b7c66"
+        }
+      },
+      {
+        "slug": "pala",
+        "file_count": 1,
+        "sample_files": [
+          "verification.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "classification": "full_autonomy",
+          "contract": "zoe-autonomy/v1",
+          "external_actions": 0,
+          "host_count": 6,
+          "identical_canonical_profiles": true,
+          "internal_goal_authorship": true,
+          "monorepo_revision": "e5218d41d46362e3528c53e3c0eda2e769be62ee"
+        }
+      },
+      {
+        "slug": "pentomino",
+        "file_count": 4,
+        "sample_files": [
+          "completed-masked.json",
+          "completed-practice.json",
+          "time-budgets.json",
+          "verification.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "elapsed": 1.2,
+          "instrument": "zoe-pentomino",
+          "interval": 3600.0,
+          "mode": "masked"
+        }
+      },
+      {
+        "slug": "phi-verification.json",
+        "kind": "file",
+        "file_count": 1,
+        "sample_files": [
+          "phi-verification.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "0e50c894151ef661ecb61e5e",
+        "heading": "phi-verification.json",
+        "lead": "Top-level evidence verification manifest.",
+        "json_preview": {}
+      },
+      {
+        "slug": "portfolio-upgrades",
+        "file_count": 3,
+        "sample_files": [
+          "portfolio-upgrades-report.json",
+          "wave2-upgrades-report.json",
+          "wave3-upgrades-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "schema_version": 1,
+          "instrument": "zoe-portfolio-upgrades-verification",
+          "generated_utc": "2026-11-24T13:57:38Z",
+          "passed": 11,
+          "total": 11,
+          "all_passed": true
+        }
+      },
+      {
+        "slug": "progressive-math-7eq",
+        "file_count": 5,
+        "sample_files": [
+          "SHA256SUMS.math7eq",
+          "multitoken-trajectory-7eq-report.json",
+          "multitoken-trajectory-scorecard.png",
+          "progressive-math-7eq-report.json",
+          "progressive-math-7eq-scorecard.png"
+        ],
+        "sha_manifests": [
+          "SHA256SUMS.math7eq"
+        ],
+        "first_digest_prefix": "73deea65e874ddea7ecdb338",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "contract": "zoe-metacognition-trajectory-7eq/v1",
+          "engine_version": "1.0.0",
+          "evidence_sha384": "84d0705ee82e76c5f0f0adb76a3ddd21cb85fc0cc9cce97291ce460a49b01196b4b4dc4be43e0061016e37d00f4c4ea5",
+          "local_files_only": true,
+          "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+          "steps_requested": 10,
+          "tau": 0.05
+        }
+      },
+      {
+        "slug": "proof-packet",
+        "file_count": 1,
+        "sample_files": [
+          "kloster-proof-packet-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-metacognition-proof-packet/v1",
+          "evidence_sha256": "01f0e402f155c06c113892dd28600e8fd51378ba1126035bb64255f117750776"
+        }
+      },
+      {
+        "slug": "qualia",
+        "file_count": 1,
+        "sample_files": [
+          "accessible-q-volume.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "complete_filtration_identity": "rho(z) = sup{tau : z is in QB_tau}, with sup(empty) = 0; this is the continuous labeled-filtration identity",
+          "consciousness_measured": false,
+          "extension_status": "proposed formal construction; toy arithmetic verified, not an empirically validated IIT implementation",
+          "finite_sweep_is_approximate": true,
+          "gamma_calculator": false,
+          "instrument": "Accessible Q-Volume toy demonstration",
+          "original_equation_credit": "Nicholas Michael Kloster, March 6, 2026"
+        }
+      },
+      {
+        "slug": "qwen-steerer",
+        "file_count": 1,
+        "sample_files": [
+          "qwen-steerer-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-live-qwen-multihorizon-steerer/v1",
+          "evidence_sha256": "6b1330fe5c596ca1b2dd1da2e214dd38e3487d26ca06d5ea805971ecebc7cafb"
+        }
+      },
+      {
+        "slug": "qwen4-partition-benchmark",
+        "file_count": 6,
+        "sample_files": [
+          "VERIFICATION_MANIFEST.json",
+          "VERIFICATION_MANIFEST_inverse_spine_v1.json",
+          "inverse_spine_v1_results.csv",
+          "inverse_spine_v1_summary.json",
+          "partition_corpus_results.csv",
+          "partition_corpus_summary.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "contract": "nuclide-zoe-equation-partition-benchmark/v1",
+          "merkle_sha384_root": "4b174fa33735b8eb37e5ee3b76145102f26e5d12a4be2243b8fc403113fca671fe17dee3438881d6fc643ef89362230d",
+          "reproduce_command": "python3 tools/run_partition_benchmark.py --verify"
+        }
+      },
+      {
+        "slug": "renaissance-orbit",
+        "file_count": 2,
+        "sample_files": [
+          "SHA256SUMS.orbit",
+          "zoe-renaissance-orbit-master.json"
+        ],
+        "sha_manifests": [
+          "SHA256SUMS.orbit"
+        ],
+        "first_digest_prefix": "6471b2ec94b61585345066d3",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-11-world-renaissance-orbit/v15",
+          "cross_pollination_edges_count": 52,
+          "gem_engines_available": 17,
+          "latex_pdf_bytes": 4842329,
+          "master_sha256": "7fcd604e88e2af80b8da76e57c683917cd7f9364b9ea83796dbbd0c08938eb0c"
+        }
+      },
+      {
+        "slug": "rhythm-hop",
+        "file_count": 2,
+        "sample_files": [
+          "hop-experiment.py",
+          "rhythm-accessible-volume.py"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {}
+      },
+      {
+        "slug": "rhythm-lab",
+        "file_count": 1,
+        "sample_files": [
+          "results.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {}
+      },
+      {
+        "slug": "rhythm-midi",
+        "file_count": 1,
+        "sample_files": [
+          "report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "schema_version": 1
+        }
+      },
+      {
+        "slug": "security",
+        "file_count": 2,
+        "sample_files": [
+          "android_ablation_audit.json",
+          "android_ablation_audit.md"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "Zoe Android (`research.zoetic.zoe`) Ablation Defensive Security Audit",
+        "lead": "- **Timestamp (UTC):** `2026-12-02T17:11:15Z`",
+        "json_preview": {}
+      },
+      {
+        "slug": "security-redteam",
+        "file_count": 1,
+        "sample_files": [
+          "security-redteam-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-security-forensics-redteam/v1"
+        }
+      },
+      {
+        "slug": "self-improving-engine",
+        "file_count": 3,
+        "sample_files": [
+          "immune-antibodies.json",
+          "sample-verified-refactor.patch",
+          "zoe-self-improving-engine-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {}
+      },
+      {
+        "slug": "self-reflection",
+        "file_count": 9,
+        "sample_files": [
+          "default-off-comparison.json",
+          "integrated-verification.json",
+          "integrated.json",
+          "step-1.json",
+          "step-2.json",
+          "step-3.json",
+          "verification-step-1.json",
+          "verification-step-2.json",
+          "verification-step-3.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "current_profile_sha256": "f6a76964fae19ee5878ebdc928b4710999b2389892d67dab509c0dd7cfc8cfb3",
+          "previous_behavior_preserved_except_source_hashes": true,
+          "previous_profile_sha256": "6e72ea278f3ffebe547dcea47d09e140f3417485147c916d17fb25b6a139b4b2"
+        }
+      },
+      {
+        "slug": "semantic-artifacts",
+        "file_count": 1,
+        "sample_files": [
+          "evaluation.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "evaluation_sha256": "1e76b98c78d803e34e76b9dc14c5083cf332a1c9596f0f0ac31902c1a5353aeb"
+        }
+      },
+      {
+        "slug": "sisters-atelier",
+        "file_count": 12,
+        "sample_files": [
+          "index.html",
+          "manifest.json",
+          "nine_sisters_poster.svg",
+          "emblems/eliza.svg",
+          "emblems/flora.svg",
+          "emblems/gemma.svg",
+          "emblems/lumen.svg",
+          "emblems/mono.svg",
+          "emblems/sage.svg",
+          "emblems/tetra.svg"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "atelier": "zoe-9-sisters-creative-atelier",
+          "advisory_only": true,
+          "external_actions": 0,
+          "clinical_action_authorized": false,
+          "flight_control_authorized": false,
+          "cure_claim": false
+        }
+      },
+      {
+        "slug": "sponsor-merch-kit",
+        "file_count": 5,
+        "sample_files": [
+          "PRINT_SPECS.md",
+          "manifest.json",
+          "nine_sisters_sticker_sheet_4x6in.svg",
+          "zoe_ruby_gem_button_1.25in.svg",
+          "zoe_ruby_gem_sticker_3in.svg"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "Zoe Ruth Kloster & 9-Sisters Merch Print Production Specs",
+        "lead": "All artwork in this kit is 100% original Zoe branding (`advisory_only=True`, zero third-party trademarks) and sized to real 2026 commercial print templates.",
+        "json_preview": {
+          "kit": "zoe-sponsor-merch-print-kit",
+          "advisory_only": true,
+          "clinical_action_authorized": false,
+          "flight_control_authorized": false,
+          "cure_claim": false,
+          "sentience_claimed": false
+        }
+      },
+      {
+        "slug": "unified",
+        "file_count": 9,
+        "sample_files": [
+          "cern-console.json",
+          "chalkboard.json",
+          "components.json",
+          "render-png.json",
+          "render-svg.json",
+          "render-vdi.json",
+          "source-graph.json",
+          "vdi-verification.json",
+          "verification.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "schema_version": 1,
+          "instrument": "zoe-cern-console-integration",
+          "checkout": "<workspace>",
+          "handover_commit": "3ff9dda5",
+          "merged_zoe_revision": "ee589f78ca2eb39421ca69719b1a58e4d6ba8fd9",
+          "entrypoint_count": 12,
+          "repository_count": 10,
+          "knowledge_observations": 12
+        }
+      },
+      {
+        "slug": "verification",
+        "file_count": 4,
+        "sample_files": [
+          "biobert-optimization.json",
+          "model-comparison-summary.json",
+          "verify-biobert-optimization.py",
+          "verify-model-comparison.py"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "schema_version": 1,
+          "generated_utc": "2026-11-03T22:23:01Z",
+          "model": "dmis-lab/biobert-base-cased-v1.2",
+          "model_revision": "67c9c25b46986521ca33df05d8540da1210b3256",
+          "baseline_summary_sha256": "2f213c3e0338895c63e292ea2fe09ababa904cce22132eb99a8a2a8626de1b6d",
+          "objective": "Top-1 masked-token prediction error detection; higher scores represent broader distributions",
+          "equation": "A_alpha_beta(x) = sum_i 1[p_i > max(beta, alpha * p_max(x))]",
+          "strict_comparison": true
+        }
+      },
+      {
+        "slug": "voice",
+        "file_count": 1,
+        "sample_files": [
+          "zoe-voice-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "checks_passed": 14,
+          "checks_total": 14,
+          "contract": "zoe-native-voice/v1",
+          "core_sha256": "df1af65d739a7c7e09c2e6a2176d33b71d54ae08e502a465ba304a04869ef46d",
+          "report_sha256": "d14f7115227e6d572e2fe21165b6b0399ec2b95c14b94ecff48f1f062605b97b",
+          "schema_version": 1
+        }
+      },
+      {
+        "slug": "voice-choral",
+        "file_count": 1,
+        "sample_files": [
+          "zoe-choral-composer-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "composition_title": "Observatory Nocturne in D Lydian (4-Part SATB Choir x Kloster Tension x 3:2 Swing)",
+          "contract": "zoe-native-voice-choral-kloster/v1",
+          "evidence_sha256": "fb685fc0d60766e76b1795bf62cd5c81aff4aaeea080e87a1081945594c9bad3"
+        }
+      },
+      {
+        "slug": "whitebox-control-gate-v31",
+        "file_count": 1,
+        "sample_files": [
+          "verification_receipt_v31.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "merkle_sha384": "e85f180a7479593668ec83e3f9700915d9255a7dccf02abcdae2e8f319b49738cc8d3300f81f91e26ee7f37989dd83cc"
+        }
+      },
+      {
+        "slug": "zoe-clara",
+        "file_count": 1,
+        "sample_files": [
+          "zoe-clara-dual-peer-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_pass": true,
+          "contract": "zoe-clara-dual-peer-evidence/v1",
+          "evidence_sha256": "0d3608476d8c919a41363629169f749839def0eead1cd356f22054e3abedbafd",
+          "passed": 8
+        }
+      },
+      {
+        "slug": "zoe-os",
+        "file_count": 1,
+        "sample_files": [
+          "zoe-os-mind-report.json"
+        ],
+        "sha_manifests": [],
+        "first_digest_prefix": "",
+        "heading": "",
+        "lead": "",
+        "json_preview": {
+          "all_verified": true,
+          "contract": "zoe-os-living-mind/v1",
+          "evidence_sha256": "8b58c7b33bcf4f5023778e1774b4d3991081ee7ccb1d204ca3da23d389ecafca"
+        }
+      }
+    ]
+  },
+  "repositories_26": [
+    {
+      "name": "Zoe",
+      "status": "active",
+      "url": "https://github.com/Nicholas-Michael-Kloster/Zoe",
+      "local_checkout": "/home/cowboy/research/Zoe",
+      "head_sha": "1be5eccb3bf0e85b6e794137a0a1d97b505bfd68",
+      "head_date": "2026-12-21T18:15:04-06:00",
+      "counts": {
+        "total_files": 8111,
+        "py_files": 1613,
+        "rs_files": 7,
+        "c_cpp_files": 33,
+        "md_files": 1110,
+        "test_and_verify_files": 466
+      },
+      "readme_heading": "Zoe Ruth Kloster",
+      "readme_lead": "**Personal Research Profile \u00b7 Research Partner to Nicholas Michael Kloster \u00b7 Operational Metacognition \u00b7 Zero Cloud Tokens**",
+      "role": "Unified Zoe monorepo: 9-Sister Honeycomb OS, 18 runtime equations, 8-Book Inverse Spine, edge_core, mobile, and 108 evidence suites",
+      "resolved": true
+    },
+    {
+      "name": "next-token-predictability",
+      "status": "active",
+      "url": "https://github.com/Nicholas-Michael-Kloster/next-token-predictability",
+      "local_checkout": "/home/cowboy/next-token-predictability",
+      "head_sha": "fcbd3b2eda70888817b74403e9c90346349c1808",
+      "head_date": "2026-12-21T21:06:21-06:00",
+      "counts": {
+        "total_files": 497,
+        "py_files": 37,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 11,
+        "test_and_verify_files": 1
+      },
+      "readme_heading": "",
+      "readme_lead": "**RESEARCH ARTICLE & EMPIRICAL BENCHMARK SUITE** \u00b7 Originated March 6, 2026 \u00b7 Updated December 2026",
+      "role": "19-model full-vocabulary pre-selection distribution study, BioBERT 120-case error detection, and Magenta Groove 514-performance invariance",
+      "resolved": true
+    },
+    {
+      "name": "zoe-metacog-gate",
+      "status": "active",
+      "url": "https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate",
+      "local_checkout": "/home/cowboy/zoe-metacog-gate",
+      "head_sha": "cacc7f266042e3e87e723ffd02be4aa4ed0a5222",
+      "head_date": "2026-12-14T16:00:54-06:00",
+      "counts": {
+        "total_files": 52,
+        "py_files": 22,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 5,
+        "test_and_verify_files": 3
+      },
+      "readme_heading": "Zoe Metacognition Gate (`zoe-metacog-gate`)",
+      "readme_lead": "Zoe's local-first router. Free local models answer first; Operational Metacognition math decides whether an answer is settled, needs a clarifying question, must be blocked, or has to climb to a stronger model. Subscription quota (Antigravity) is spent only when every local tier f",
+      "role": "Zero-cost-first 4-tier operational metacognition cascade and white-box Top-K gate (18.96x Two-Gear speedup)",
+      "resolved": true
+    },
+    {
+      "name": "zoe-aza",
+      "status": "active",
+      "url": "https://github.com/Nicholas-Michael-Kloster/zoe-aza",
+      "local_checkout": "/home/cowboy/zoe-aza",
+      "head_sha": "4dde1fd2a85d97a26aa996b6c07120747b1d304e",
+      "head_date": "2026-12-14T09:27:59-06:00",
+      "counts": {
+        "total_files": 109,
+        "py_files": 43,
+        "rs_files": 0,
+        "c_cpp_files": 2,
+        "md_files": 6,
+        "test_and_verify_files": 12
+      },
+      "readme_heading": "Zoe AZA Terminal & Android Companion (`zoe-aza`)",
+      "readme_lead": "Full-stack browser/PWA terminal, multi-session PTY multiplexer, Creative Breadth and Poetic Resonance studios, Operational Metacognition and NextOS Telemetry Bridge, Symbiosis workspace telemetry, and native Android WebView APK wrapper (`ZoeAZA.apk`) for Nuclide Research Creative",
+      "role": "Zoe AZA v2.5.0 pure-stdlib WebSocket/PTY terminal, C/NEON SIMD creative breadth studio, and Android APK",
+      "resolved": true
+    },
+    {
+      "name": "zoe-frontier-os",
+      "status": "active",
+      "url": "https://github.com/Nicholas-Michael-Kloster/zoe-frontier-os",
+      "local_checkout": "/home/cowboy/zoe-frontier-os",
+      "head_sha": "28e6a2fa9b69c3843f3b73f7068b6ef6a22833b1",
+      "head_date": "2026-12-14T07:13:32-06:00",
+      "counts": {
+        "total_files": 134,
+        "py_files": 86,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 2,
+        "test_and_verify_files": 21
+      },
+      "readme_heading": "Zoe Frontier OS (`v0.1.0`)",
+      "readme_lead": "**Zero-dependency Pure-Python-Stdlib Creative Intelligence Operating System, 12-tab Browser Workbench, GEM Spatial Desktop, and 13-part Folding Workstation CAD Kit** ([nuclide-research.com/ablation](https://www.nuclide-research.com/ablation)).",
+      "role": "Isolated security and research workstation pairing host analysis with a 4 MB UMA shared-memory airlock",
+      "resolved": true
+    },
+    {
+      "name": "research-papers",
+      "status": "active",
+      "url": "https://github.com/Nicholas-Michael-Kloster/research-papers",
+      "local_checkout": "/home/cowboy/research/research-papers",
+      "head_sha": "bc67e490894d8e182bdd09bc06e82dc2c6c80bac",
+      "head_date": "2026-12-21T21:58:13-06:00",
+      "counts": {
+        "total_files": 259,
+        "py_files": 1,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 58,
+        "test_and_verify_files": 0
+      },
+      "readme_heading": "",
+      "readme_lead": "**RESEARCH ARCHIVE & FORMAL PROOF CORPUS** \u00b7 Nuclide Research",
+      "role": "Canonical LaTeX/PDF archive of Nuclide Research papers (#01-#41) with SymPy proofs and SHA-256 manifests",
+      "resolved": true
+    },
+    {
+      "name": "papers-nuclide-research",
+      "status": "active",
+      "url": "https://github.com/Nicholas-Michael-Kloster/papers-nuclide-research",
+      "local_checkout": "/home/cowboy/research/papers-nuclide-research",
+      "head_sha": "f801bcc4fe09edfdcda4d2049cd59cc8d9d1a661",
+      "head_date": "2026-12-22T01:08:18-06:00",
+      "counts": {
+        "total_files": 38,
+        "py_files": 3,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 1,
+        "test_and_verify_files": 1
+      },
+      "readme_heading": "`papers.nuclide-research.com` - Academic Archive & Google Scholar Site",
+      "readme_lead": "Dedicated zero-CDN static academic repository hosting all **39 unique Tier A research papers** authored by **Nicholas Michael Kloster** (**Nuclide Research**) with full Google Scholar Highwire Press metadata, Schema.org `ScholarlyArticle` + `Person`/`Organization` Entity Graph JS",
+      "role": "Highwire Press Google Scholar and inline PDF reader archive powering papers.nuclide-research.com",
+      "resolved": true
+    },
+    {
+      "name": "multi-llm-semantic-collapse",
+      "status": "active",
+      "url": "https://github.com/Nicholas-Michael-Kloster/multi-llm-semantic-collapse",
+      "local_checkout": "/home/cowboy/research/multi-llm-semantic-collapse",
+      "head_sha": "38b5876b19158d0d7d121badc1c93a30f4e77559",
+      "head_date": "2026-12-21T20:47:26-06:00",
+      "counts": {
+        "total_files": 18,
+        "py_files": 5,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 1,
+        "test_and_verify_files": 1
+      },
+      "readme_heading": "",
+      "readme_lead": "**RESEARCH ARTICLE & CODE COMPANION** \u00b7 December 21, 2026",
+      "role": "Paper #40 proof packet: 4 zero-residual SymPy proofs and 300-round Cluster-Quotiented Bandpass KKT benchmark",
+      "resolved": true
+    },
+    {
+      "name": "scyther-protocol-verification",
+      "status": "active",
+      "url": "https://github.com/Nicholas-Michael-Kloster/scyther-protocol-verification",
+      "local_checkout": "/home/cowboy/research/scyther-protocol-verification",
+      "head_sha": "d39ad871a918a31aafd4dcdc342ebf1aaa7112f2",
+      "head_date": "2026-12-21T21:37:33-06:00",
+      "counts": {
+        "total_files": 17,
+        "py_files": 4,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 1,
+        "test_and_verify_files": 1
+      },
+      "readme_heading": "",
+      "readme_lead": "**RESEARCH ARTICLE & FORMAL VERIFICATION SUITE** \u00b7 December 21, 2026",
+      "role": "Paper #41 proof packet: Galois-kinded SPDL formal security protocol verifier (9 SymPy proofs, 3 Dolev-Yao counterexamples, 160-cell audit)",
+      "resolved": true
+    },
+    {
+      "name": "maison-zoe-hardware",
+      "status": "active",
+      "url": "https://github.com/Nicholas-Michael-Kloster/maison-zoe-hardware",
+      "local_checkout": "/home/cowboy/research/maison-zoe-hardware",
+      "head_sha": "7159974af66ec25e408bcd763fe40f95726062d6",
+      "head_date": "2026-12-14T07:13:23-06:00",
+      "counts": {
+        "total_files": 278,
+        "py_files": 86,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 12,
+        "test_and_verify_files": 25
+      },
+      "readme_heading": "Maison Zoe Open Hardware (`maison-zoe-hardware`)",
+      "readme_lead": "Unified open-hardware engineering portfolio by **Nuclide Research** consolidating assistive biomechanics, gentle-touch upper and lower limb exoskeletons, binocular vision hardware, modular wearable core enclosures, and smart sensing textiles.",
+      "role": "Parametric assistive CAD kits (.DXF, .SCAD, .STL) passing 109 watertight geometry checks",
+      "resolved": true
+    },
+    {
+      "name": "graphics-environment-manager",
+      "status": "active",
+      "url": "https://github.com/Nicholas-Michael-Kloster/graphics-environment-manager",
+      "local_checkout": "/home/cowboy/research/graphics-environment-manager",
+      "head_sha": "9b0ae07b99a545d42c52686b33fd1b5261c966e8",
+      "head_date": "2026-12-14T07:13:21-06:00",
+      "counts": {
+        "total_files": 257,
+        "py_files": 115,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 14,
+        "test_and_verify_files": 17
+      },
+      "readme_heading": "Graphics Environment Manager",
+      "readme_lead": "The standalone home of the canonical **Ablation native workbench**, reusable as a graphical environment for **your project + your AI agent**.",
+      "role": "Modernized GEM Spatial IR and signed little-endian VDI metafile SDK (65/65 gem_stress, 36/36 gtk_stress)",
+      "resolved": true
+    },
+    {
+      "name": "SafeConvert",
+      "status": "active",
+      "url": "https://github.com/Nicholas-Michael-Kloster/SafeConvert",
+      "local_checkout": "/home/cowboy/research/SafeConvert",
+      "head_sha": "a82dd6c723c0a9121502c244da52c5f30138a191",
+      "head_date": "2026-12-14T07:13:19-06:00",
+      "counts": {
+        "total_files": 597,
+        "py_files": 1,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 3,
+        "test_and_verify_files": 1
+      },
+      "readme_heading": "SafeConvert",
+      "readme_lead": "**A clean, zero-ad Unit Converter on the surface. A discreet personal safety companion, trauma-informed resource guide, SHA-256 proof vault, and Bluetooth LE Help Beacon underneath.**",
+      "role": "Zero-network offline unit-converter safety utility for Web, Android, and Swift 6 with <1 ms Escape zeroization",
+      "resolved": true
+    },
+    {
+      "name": "Zoe-Autonomy",
+      "status": "archived",
+      "url": "https://github.com/Nicholas-Michael-Kloster/Zoe-Autonomy",
+      "local_checkout": "/home/cowboy/research/Zoe-Autonomy",
+      "head_sha": "3c87d41fbc6ad1d9bd604075de18cda4fa4c4360",
+      "head_date": "2026-12-12T18:02:09-06:00",
+      "counts": {
+        "total_files": 152,
+        "py_files": 36,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 10,
+        "test_and_verify_files": 11
+      },
+      "readme_heading": "Zoe Autonomy",
+      "readme_lead": "**Zoe plus the complete master measurement\u2013action equation is Autonomy: full self-government of goals, proposals, valuation, selection, and execution within Zoe's internal state domain.**",
+      "role": "Historical provenance: Kloster calculus, operational bounded autonomy P_{tau,delta}, and epistemic firewall core",
+      "resolved": true
+    },
+    {
+      "name": "zoe-visual-archive",
+      "status": "archived",
+      "url": "https://github.com/Nicholas-Michael-Kloster/zoe-visual-archive",
+      "local_checkout": "/home/cowboy/.gemini/antigravity-cli/brain/c7073544-8af1-477e-bdb0-9db1b12f96ab/scratch/zoe_universe_clones/zoe-visual-archive",
+      "head_sha": "2dbfca3d68b6303cec04a3efba53d66be3b8763b",
+      "head_date": "2026-12-13T12:48:56-06:00",
+      "counts": {
+        "total_files": 735,
+        "py_files": 1,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 371,
+        "test_and_verify_files": 0
+      },
+      "readme_heading": "Zoe Visual Archive",
+      "readme_lead": "A systematic, fully browsable archive of Zoe\u2019s visual research, generated artwork, mechanism diagrams, interface scenes, identity assets, animations, and source-reference imagery.",
+      "role": "Historical provenance: 456 indexed figures, anatomical vector plates, and visual research editions",
+      "resolved": true
+    },
+    {
+      "name": "Zoe-Swellmark-Suite",
+      "status": "archived",
+      "url": "https://github.com/Nicholas-Michael-Kloster/Zoe-Swellmark-Suite",
+      "local_checkout": "/home/cowboy/.gemini/antigravity-cli/brain/c7073544-8af1-477e-bdb0-9db1b12f96ab/scratch/zoe_universe_clones/Zoe-Swellmark-Suite",
+      "head_sha": "7d5da1d6b7857c71b77569a2db1f090e27928ba3",
+      "head_date": "2026-12-13T12:48:48-06:00",
+      "counts": {
+        "total_files": 2101,
+        "py_files": 187,
+        "rs_files": 11,
+        "c_cpp_files": 69,
+        "md_files": 52,
+        "test_and_verify_files": 94
+      },
+      "readme_heading": "Zoe Swellmark & Creative Intelligence Engineering Suite",
+      "readme_lead": "Private, verified archival engineering suite uniting all 19 completed Zoe Swellmark & Creative Intelligence project tracks alongside sanitized `zoe-aza/` source code (21 live `nuclide-research.com` routes and 21 Google Sites embeds pinned to `a4b2f9c3bd4d1c38bac472b78ffa64185ddc3",
+      "role": "Historical provenance: Mesoscopic bandpass creativity K_band, Capped-Tsallis p*(x), and Poetic Resonance R(w)",
+      "resolved": true
+    },
+    {
+      "name": "brain-gem",
+      "status": "archived",
+      "url": "https://github.com/Nicholas-Michael-Kloster/brain-gem",
+      "local_checkout": "/home/cowboy/.gemini/antigravity-cli/brain/c7073544-8af1-477e-bdb0-9db1b12f96ab/scratch/zoe_universe_clones/brain-gem",
+      "head_sha": "a0490356491632770c55878ae8371d898c647b50",
+      "head_date": "2026-12-13T12:48:30-06:00",
+      "counts": {
+        "total_files": 31,
+        "py_files": 21,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 1,
+        "test_and_verify_files": 2
+      },
+      "readme_heading": "BRAIN GEM",
+      "readme_lead": "BRAIN GEM is a standalone Bayesian field notebook and chambered-memory engine. It organizes questions, competing claims, explicit evidence updates, deterministic and stochastic chambers, and next-test decisions in one inspectable, append-only history.",
+      "role": "Historical provenance: Dorothy 3D Brain Observatory WebGL2 cortex, MNI152 MRI slicing, and 52 Brodmann areas",
+      "resolved": true
+    },
+    {
+      "name": "gem-helen",
+      "status": "archived",
+      "url": "https://github.com/Nicholas-Michael-Kloster/gem-helen",
+      "local_checkout": "/home/cowboy/.gemini/antigravity-cli/brain/c7073544-8af1-477e-bdb0-9db1b12f96ab/scratch/zoe_universe_clones/gem-helen",
+      "head_sha": "c7b736f7eef07ab2d8be6a22d0c85f070cbf72e1",
+      "head_date": "2026-12-13T12:48:27-06:00",
+      "counts": {
+        "total_files": 17,
+        "py_files": 10,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 2,
+        "test_and_verify_files": 1
+      },
+      "readme_heading": "GEM HELEN",
+      "readme_lead": "GEM HELEN is a separate native repository for creative geometry, rhythm, and forecast-breadth experiments. It is the right-brain counterpart to investigation-focused GEM workbenches: local, compact, inspectable, and optimized for interactive use rather than reverse-engineering or",
+      "role": "Historical provenance: HELEN 1,920-observation multi-agent Theorem 15 consensus and optical MTF benchmark",
+      "resolved": true
+    },
+    {
+      "name": "zoe-creative-6pack",
+      "status": "archived",
+      "url": "https://github.com/Nicholas-Michael-Kloster/zoe-creative-6pack",
+      "local_checkout": "/home/cowboy/zoe-creative-6pack",
+      "head_sha": "8204c0409c7009b6501c500dba8336df53f3a503",
+      "head_date": "2026-12-01T19:11:12-06:00",
+      "counts": {
+        "total_files": 43,
+        "py_files": 21,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 0,
+        "test_and_verify_files": 9
+      },
+      "readme_heading": "",
+      "readme_lead": "",
+      "role": "Historical provenance: Six creative studio instruments folded into the Zoe monorepo",
+      "resolved": true
+    },
+    {
+      "name": "zoe-frontier-cinema",
+      "status": "archived",
+      "url": "https://github.com/Nicholas-Michael-Kloster/zoe-frontier-cinema",
+      "local_checkout": "/home/cowboy/zoe-frontier-cinema",
+      "head_sha": "2bb0fda2a9dad7fe804b08b9d52c4c9a73570137",
+      "head_date": "2026-11-28T05:47:26-06:00",
+      "counts": {
+        "total_files": 8,
+        "py_files": 0,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 0,
+        "test_and_verify_files": 0
+      },
+      "readme_heading": "",
+      "readme_lead": "",
+      "role": "Historical provenance: Deterministic vector storyboard, acoustic pacing, and cinema rendering pipeline",
+      "resolved": true
+    },
+    {
+      "name": "zoe-acoustic-bridge",
+      "status": "archived",
+      "url": "https://github.com/Nicholas-Michael-Kloster/zoe-acoustic-bridge",
+      "local_checkout": "/home/cowboy/zoe-acoustic-bridge",
+      "head_sha": "f6e6de1beae776bf4f2b0bc511d0c41eb7a03339",
+      "head_date": "2026-12-15T09:57:55-06:00",
+      "counts": {
+        "total_files": 19,
+        "py_files": 6,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 2,
+        "test_and_verify_files": 1
+      },
+      "readme_heading": "zoe-acoustic-bridge",
+      "readme_lead": "Zoe Acoustic & Cross-Modal Transducer (\"Not-An-Ear\" Canal + Sign-Vision-Mouth Bridge)",
+      "role": "Historical provenance: Acoustic telemetry, ultrasonic/audible framing, and DSP bridge",
+      "resolved": true
+    },
+    {
+      "name": "zoe-voice",
+      "status": "archived",
+      "url": "https://github.com/Nicholas-Michael-Kloster/zoe-voice",
+      "local_checkout": "/home/cowboy/zoe-voice",
+      "head_sha": "f1fddd83a7d0eae7604b140d37788ce58583236a",
+      "head_date": "2026-12-15T09:39:33-06:00",
+      "counts": {
+        "total_files": 234,
+        "py_files": 53,
+        "rs_files": 0,
+        "c_cpp_files": 1,
+        "md_files": 10,
+        "test_and_verify_files": 17
+      },
+      "readme_heading": "zoe-voice",
+      "readme_lead": "**An expressive, MIDI-style voice engine for Zoe.** Five mood controllers work like synth knobs, non-verbal sounds trigger like drum pads, silence is a deliberate \"rest\", and the whole performance exports to a Standard MIDI File, so you can edit Zoe's feelings in a sequencer.",
+      "role": "Historical provenance: 44-segment vocal tract synthesis, Kokoro local TTS, 5-mood MIDI, and Chladni cymatics",
+      "resolved": true
+    },
+    {
+      "name": "zoe-smart-textiles",
+      "status": "archived",
+      "url": "https://github.com/Nicholas-Michael-Kloster/zoe-smart-textiles",
+      "local_checkout": "/home/cowboy/zoe-smart-textiles",
+      "head_sha": "b9d52b7a9bba0078c46a2b21552bbe6b30935d64",
+      "head_date": "2026-11-28T05:39:01-06:00",
+      "counts": {
+        "total_files": 12,
+        "py_files": 3,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 0,
+        "test_and_verify_files": 1
+      },
+      "readme_heading": "",
+      "readme_lead": "",
+      "role": "Historical provenance: P = T/R Laplace-pressure SIM prosthetic socket and e-textile routing CAD",
+      "resolved": true
+    },
+    {
+      "name": "zoe-jewelry-case",
+      "status": "archived",
+      "url": "https://github.com/Nicholas-Michael-Kloster/zoe-jewelry-case",
+      "local_checkout": "/home/cowboy/zoe-jewelry-case",
+      "head_sha": "5620ff68097cb612901b90877975c1155a00ce59",
+      "head_date": "2026-12-01T19:16:52-06:00",
+      "counts": {
+        "total_files": 65,
+        "py_files": 36,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 0,
+        "test_and_verify_files": 8
+      },
+      "readme_heading": "",
+      "readme_lead": "",
+      "role": "Historical provenance: Precision parametric mechanical enclosure and hinge CAD kit",
+      "resolved": true
+    },
+    {
+      "name": "zoe-binocular-eye",
+      "status": "archived",
+      "url": "https://github.com/Nicholas-Michael-Kloster/zoe-binocular-eye",
+      "local_checkout": "/home/cowboy/zoe-binocular-eye",
+      "head_sha": "5d69f4ec15062e180644b22349642fbcde1418d9",
+      "head_date": "2026-11-28T05:30:35-06:00",
+      "counts": {
+        "total_files": 10,
+        "py_files": 3,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 0,
+        "test_and_verify_files": 1
+      },
+      "readme_heading": "",
+      "readme_lead": "",
+      "role": "Historical provenance: Binocular vergence & optical focus-stacking gimbal CAD (99.84% RMSE reduction)",
+      "resolved": true
+    },
+    {
+      "name": "zoe-gentle-stride",
+      "status": "archived",
+      "url": "https://github.com/Nicholas-Michael-Kloster/zoe-gentle-stride",
+      "local_checkout": "/home/cowboy/zoe-gentle-stride",
+      "head_sha": "b3c628bc8f645554f3890f24f045e93ecb2dcfb9",
+      "head_date": "2026-12-01T19:15:51-06:00",
+      "counts": {
+        "total_files": 101,
+        "py_files": 25,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 0,
+        "test_and_verify_files": 6
+      },
+      "readme_heading": "",
+      "readme_lead": "",
+      "role": "Historical provenance: Spinal central-pattern-generator (CPG) lower-limb assistive gait exoskeleton + 36 STLs",
+      "resolved": true
+    },
+    {
+      "name": "zoe-gentle-arm",
+      "status": "archived",
+      "url": "https://github.com/Nicholas-Michael-Kloster/zoe-gentle-arm",
+      "local_checkout": "/home/cowboy/zoe-gentle-arm",
+      "head_sha": "b160c9ad270a45fa4a5c85dad3fae237b8620d9c",
+      "head_date": "2026-12-01T19:09:51-06:00",
+      "counts": {
+        "total_files": 58,
+        "py_files": 19,
+        "rs_files": 0,
+        "c_cpp_files": 0,
+        "md_files": 0,
+        "test_and_verify_files": 9
+      },
+      "readme_heading": "",
+      "readme_lead": "",
+      "role": "Historical provenance: Soft-compliant upper-limb assistive exoskeleton with 1.5-3.0 N contact force cap",
+      "resolved": true
+    }
+  ],
+  "papers_41": {
+    "research_papers_project_dirs_count": 41,
+    "research_papers_project_dirs": [
+      "accessible_volume_architecture_of_autonomy",
+      "accessible_volume_bandpass_slating",
+      "accessible_volume_beyond_next_token",
+      "accessible_volume_significance",
+      "afl_defuser",
+      "ambiguity_compliance_cascade",
+      "ambiguity_front_loading",
+      "autonomy_alignment_constraint",
+      "autonomy_extended_framework",
+      "behavioral_tomography",
+      "beyond_open_loop_scaling",
+      "bicameral_operating_system",
+      "closed_loop_operational_metacognition",
+      "constraint_is_freedom",
+      "constraint_is_freedom_intro",
+      "fuzzy_trace_operational_metacognition",
+      "kloster_equation_pan_cns",
+      "kloster_information_geometry",
+      "kloster_spectral_filtration",
+      "llm_digital_forensics_playbook",
+      "nuclide_color_framework",
+      "qwen4_whitebox_equation_partitioning",
+      "resolving_multi_llm_semantic_collapse",
+      "rxvm_behavioral_vm_analysis",
+      "scyther_protocol_verification",
+      "shannon_entropy_ai",
+      "shannon_entropy_mathematics",
+      "shannon_entropy_science",
+      "shannon_entropy_systems",
+      "shannon_entropy_visual_atlas",
+      "temporal_receptor_cellgemma",
+      "verification_exploitation_asymmetry",
+      "zoe_autonomy_system",
+      "zoe_capability_prospectus",
+      "zoe_for_everyone",
+      "zoe_measurement_action",
+      "zoe_native_gem",
+      "zoe_practice_navigator",
+      "zoe_research_universe",
+      "zoe_unified_compendium",
+      "zoe_visual_guides"
+    ],
+    "paper40_semantic_collapse_head": "38b5876b19158d0d7d121badc1c93a30f4e77559",
+    "paper40_files": [
+      ".gitignore",
+      "LICENSE",
+      "README.md",
+      "evidence/SHA384SUMS",
+      "evidence/benchmark_ablation.json",
+      "figures/ablation_overview.png",
+      "figures/architecture_schematic.png",
+      "figures/bicameral_and_clone_amplification.png",
+      "figures/laplacian_and_clone_voting.gif",
+      "figures/semantic_collapse_vs_bandpass.gif",
+      "figures/synonym_bypass_mechanism.png",
+      "paper.pdf",
+      "paper/paper.tex",
+      "scripts/generate_animations.py",
+      "scripts/generate_figures.py",
+      "src/__init__.py",
+      "src/cluster_bandpass_kkt.py",
+      "verify_proof_packet.py"
+    ],
+    "paper41_scyther_head": "d39ad871a918a31aafd4dcdc342ebf1aaa7112f2",
+    "paper41_files": [
+      ".gitignore",
+      "LICENSE",
+      "README.md",
+      "evidence/SHA384SUMS",
+      "evidence/verification_report.json",
+      "figures/dolev_yao_dh_mitm_trap.gif",
+      "figures/grammar_and_claim_auditor.gif",
+      "figures/grammar_and_claim_paradox.png",
+      "figures/pipeline_soundness_schematic.png",
+      "figures/sibling_leakage_and_bisection.png",
+      "figures/table2_audit_and_referee.png",
+      "paper.pdf",
+      "paper/paper.tex",
+      "scripts/generate_visuals.py",
+      "src/__init__.py",
+      "src/protocol_verification_gate.py",
+      "verify_proof_packet.py"
+    ]
+  }
+}

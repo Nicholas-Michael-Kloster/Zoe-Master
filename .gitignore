@@ -1,0 +1,63 @@
+# Python bytecode and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.build-*/
+.eggs/
+.venv/
+venv/
+env/
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Rust and C/C++ build artifacts
+target/
+*.o
+*.a
+*.dylib
+*.dll
+
+# Local runtime state, databases, and scratch caches
+checkpoints/
+reports/
+*.db
+*.sqlite3
+*.log
+
+# Binary, disk image, and archive scratch files
+*.bin
+*.qcow2
+*.deb
+*.rpm
+*.extracted/
+*.tar.gz
+*.zip
+
+# Editor and OS metadata
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Private reverse-engineering targets, local scans, and secrets (never committed)
+re/
+targets/
+re_session/
+references/local_scans/
+references/local_books/
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.keystore
