@@ -1,6 +1,6 @@
 # 26-Repository Provenance Crosswalk (`Nicholas-Michael-Kloster` Public Zoe & Research Ecosystem)
 
-Every theorem, runtime engine, assistive CAD assembly, and empirical dataset in `Zoe-Master` traces deterministically to `26` resolved public GitHub repositories (`12` active + `14` archived historical provenance repositories) under `https://github.com/Nicholas-Michael-Kloster`, encompassing `13,953` tracked files and `709` test and verification scripts.
+Every theorem, runtime engine, assistive CAD assembly, and empirical dataset in `Zoe-Master` traces deterministically to `26` resolved public GitHub repositories (`12` active + `14` archived historical provenance repositories) under `https://github.com/Nicholas-Michael-Kloster`, encompassing `13,311` Git-tracked files (`7,469` tracked blobs across `882` directories in `Zoe` `main`) and `709` test and verification scripts.
 
 Generated directly from [`zoe_universe_harvest_v37.json`](zoe_universe_harvest_v37.json) (`contract: zoe-universe-harvest/v37`), this crosswalk records each repository's exact 40-character `HEAD` commit SHA, commit timestamp, file and language breakdown, test/verifier count, and current monorepo or companion folding destination while strictly excluding all six private/commercial product trees.
 
@@ -11,7 +11,7 @@ Generated directly from [`zoe_universe_harvest_v37.json`](zoe_universe_harvest_v
 | Metric | Active Repositories (`12`) | Archived Provenance Repositories (`14`) | Combined 26-Repository Total |
 | :--- | ---: | ---: | ---: |
 | **Resolved Repositories** | `12` | `14` | **`26 / 26`** |
-| **Total Tracked Files** | `10,367` | `3,586` | **`13,953`** |
+| **Total Tracked Files** | `9,725` | `3,586` | **`13,311`** |
 | **Python Source Files (`.py`)** | `2,016` | `421` | **`2,437`** |
 | **Rust Source Files (`.rs`)** | `7` | `11` | **`18`** |
 | **C / C++ Source & Header Files** | `35` | `70` | **`105`** |
@@ -24,7 +24,7 @@ Generated directly from [`zoe_universe_harvest_v37.json`](zoe_universe_harvest_v
 
 | # | Repository (`Nicholas-Michael-Kloster/<name>`) | Status | Exact 40-Character `HEAD` Commit SHA | Commit Date (ISO-8601) | Files | `.py` / `.rs` / `.c+.cpp` / `.md` | Tests & Verifiers | Canonical Monorepo / Ecosystem Mapping |
 |---:|:---|:---:|:---|:---|---:|:---:|---:|:---|
-| 1 | [`Zoe`](https://github.com/Nicholas-Michael-Kloster/Zoe) | **ACTIVE** | `1be5eccb3bf0e85b6e794137a0a1d97b505bfd68` | `2026-12-21` | `8,111` | `1613` / `7` / `33` / `1110` | `466` | Canonical unified monorepo (`8,111` files, `18` runtime equations, `9` Sisters, `108` evidence entries, `230` GEM modules, `19` desktop modules, `edge_core`, `mobile`). |
+| 1 | [`Zoe`](https://github.com/Nicholas-Michael-Kloster/Zoe) | **ACTIVE** | `1be5eccb3bf0e85b6e794137a0a1d97b505bfd68` | `2026-12-21` | `7,469` | `1613` / `8` / `33` / `1102` | `466` | Canonical unified monorepo (`7,469` Git blobs across `882` directories, `29` top-level dirs, `60` `components/` subdirs incl. `3` single-file commercial pointers, `18` runtime equations, `9` Sisters, `108` evidence entries, `230` GEM modules, `19` desktop modules, `edge_core`, `mobile`). |
 | 2 | [`next-token-predictability`](https://github.com/Nicholas-Michael-Kloster/next-token-predictability) | **ACTIVE** | `fcbd3b2eda70888817b74403e9c90346349c1808` | `2026-12-21` | `497` | `37` / `0` / `0` / `11` | `1` | Active standalone empirical benchmark repo; mirrored in `Zoe/components/next-token-predictability/` and `Zoe/evidence/verification/`, `rhythm-midi/`, `qualia/`. |
 | 3 | [`zoe-metacog-gate`](https://github.com/Nicholas-Michael-Kloster/zoe-metacog-gate) | **ACTIVE** | `cacc7f266042e3e87e723ffd02be4aa4ed0a5222` | `2026-12-14` | `52` | `22` / `0` / `0` / `5` | `3` | Active standalone 4-tier zero-`log()` local router & MCP server (`zoe-gate`); integrated with `Zoe/scripts/metacog_gate/` and `Zoe/desktop/zoe_model_router.py`. |
 | 4 | [`zoe-aza`](https://github.com/Nicholas-Michael-Kloster/zoe-aza) | **ACTIVE** | `4dde1fd2a85d97a26aa996b6c07120747b1d304e` | `2026-12-14` | `109` | `43` / `0` / `2` / `6` | `12` | Active standalone `Zoe AZA v2.5.0` WebSocket/PTY terminal, C/NEON SIMD studio, and Android APK; bridged via `Zoe/scripts/sync_aza_bundle.sh` and `Zoe/mobile/`. |

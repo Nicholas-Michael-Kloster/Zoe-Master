@@ -1,8 +1,8 @@
 # 02 · How Zoe Was Created
 
-Zoe grew through five chronological engineering eras and ten verification stops from a single five-page paper on March 6, 2026, into an `8,111`-file unified monorepo (`1be5eccb`, December 21, 2026) linked across `26` public repositories under `https://github.com/Nicholas-Michael-Kloster`.
+Zoe grew through five chronological engineering eras and ten verification stops from a single five-page paper on March 6, 2026, into a `7,469`-file unified Git monorepo across `882` directories (`1.84 GB` uncompressed at `1be5eccb`, December 21, 2026) linked across `26` public repositories under `https://github.com/Nicholas-Michael-Kloster`.
 
-Every architectural layer in `Nicholas-Michael-Kloster/Zoe` (`1,613` Python modules, `33` C/C++ source files, `7` Rust source files, `1,110` Markdown guides, `466` test and verification scripts, and `108` cryptographically hashed evidence directories) was added only when an earlier empirical stop exposed a concrete mathematical, systems, or safety boundary. Zero Git submodules, zero external CDN dependencies, and zero commercial source leaks appear anywhere in the public build tree.
+Every architectural layer in `Nicholas-Michael-Kloster/Zoe` (`29` top-level directories + `12` root files, `60` `components/` packages reconciling the `13` initial `config/components.lock.json` imports and `42` Wave 1-3 `config/portfolio-upgrades.lock.json` integrations, `1,613` Python modules, `132` Java files, `86` Go + `15` OPA Rego files, `46` Swift 6 files, C99/C++17/Rust 2021 edge kernels, `1,102` Markdown guides, `430+` multi-language test files, and `108` cryptographically hashed evidence entries) was added only when an earlier empirical stop exposed a concrete mathematical, systems, or safety boundary. Zero Git submodules, zero external CDN dependencies, and zero commercial source leaks appear anywhere in the public build tree (`components/{ablation,cerotto,kevlar}/` hold single-file commercial license pointers bridged externally via `desktop/zoe_nuclide_bridge.py`).
 
 ---
 

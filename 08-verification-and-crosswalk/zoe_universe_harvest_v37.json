@@ -25,12 +25,13 @@
     "url": "https://github.com/Nicholas-Michael-Kloster/Zoe",
     "head_sha": "1be5eccb3bf0e85b6e794137a0a1d97b505bfd68",
     "head_date": "2026-12-21T18:15:04-06:00",
+    "git_tree_directory_count": 882,
     "counts": {
-      "total_files": 8111,
+      "total_files": 7469,
       "py_files": 1613,
       "rs_files": 7,
       "c_cpp_files": 33,
-      "md_files": 1110,
+      "md_files": 1102,
       "test_and_verify_files": 466
     },
     "top_directories": [
@@ -141,6 +142,7 @@
       "rust/src/lib.rs",
       "verify_all_edge.sh"
     ],
+    "components_count": 60,
     "components": [
       "ALIGNMENT-UNDER-PRESSURE",
       "AvailGate",
@@ -203,6 +205,58 @@
       "zoe-sima-facetime",
       "zoe-swellmark"
     ],
+    "manifest_reconciliation": {
+      "physical_components_subdirectories": 60,
+      "components_lock_initial_subtree_imports": 13,
+      "portfolio_upgrades_lock_wave1_to_3": 42,
+      "native_and_reference_components_delta": 18,
+      "commercial_1file_pointer_stubs": {
+        "ablation": [
+          "README.md"
+        ],
+        "cerotto": [
+          "README.md"
+        ],
+        "kevlar": [
+          "README.md"
+        ]
+      },
+      "active_root_github_workflows": [
+        ".github/workflows/dorothy-pages.yml",
+        ".github/workflows/mobile-build.yml",
+        ".github/workflows/verify.yml"
+      ],
+      "inactive_nested_component_workflow_subtrees": [
+        "AvailGate",
+        "PALA",
+        "agent-logging-system",
+        "dBA",
+        "fieldwork",
+        "nuclide-atlas",
+        "nuclide-method",
+        "safety-stream"
+      ],
+      "inactive_nested_component_workflow_files": [
+        "components/AvailGate/.github/workflows/test.yml",
+        "components/PALA/.github/workflows/ci.yml",
+        "components/PALA/.github/workflows/release.yml",
+        "components/agent-logging-system/.github/workflows/tests.yml",
+        "components/dBA/.github/workflows/ci.yml",
+        "components/fieldwork/.github/workflows/check.yml",
+        "components/nuclide-atlas/.github/workflows/release.yml",
+        "components/nuclide-method/.github/workflows/boundary-audit.yml",
+        "components/nuclide-method/.github/workflows/ci.yml",
+        "components/safety-stream/.github/workflows/tests.yml"
+      ],
+      "cargo_workspace_members": [
+        "edge_core/rust",
+        "poetic-resonance-engine"
+      ],
+      "cargo_workspace_excluded": [
+        "components/PALA",
+        "components/spectral"
+      ]
+    },
     "scripts_count": 127,
     "scripts_list": [
       "_render_common.py",
@@ -2357,11 +2411,11 @@
       "head_sha": "1be5eccb3bf0e85b6e794137a0a1d97b505bfd68",
       "head_date": "2026-12-21T18:15:04-06:00",
       "counts": {
-        "total_files": 8111,
+        "total_files": 7469,
         "py_files": 1613,
         "rs_files": 7,
         "c_cpp_files": 33,
-        "md_files": 1110,
+        "md_files": 1102,
         "test_and_verify_files": 466
       },
       "readme_heading": "Zoe Ruth Kloster",
@@ -2397,11 +2451,11 @@
       "head_sha": "cacc7f266042e3e87e723ffd02be4aa4ed0a5222",
       "head_date": "2026-12-14T16:00:54-06:00",
       "counts": {
-        "total_files": 52,
+        "total_files": 46,
         "py_files": 22,
         "rs_files": 0,
         "c_cpp_files": 0,
-        "md_files": 5,
+        "md_files": 2,
         "test_and_verify_files": 3
       },
       "readme_heading": "Zoe Metacognition Gate (`zoe-metacog-gate`)",
@@ -2417,11 +2471,11 @@
       "head_sha": "4dde1fd2a85d97a26aa996b6c07120747b1d304e",
       "head_date": "2026-12-14T09:27:59-06:00",
       "counts": {
-        "total_files": 109,
+        "total_files": 94,
         "py_files": 43,
         "rs_files": 0,
         "c_cpp_files": 2,
-        "md_files": 6,
+        "md_files": 5,
         "test_and_verify_files": 12
       },
       "readme_heading": "Zoe AZA Terminal & Android Companion (`zoe-aza`)",
@@ -2437,11 +2491,11 @@
       "head_sha": "28e6a2fa9b69c3843f3b73f7068b6ef6a22833b1",
       "head_date": "2026-12-14T07:13:32-06:00",
       "counts": {
-        "total_files": 134,
+        "total_files": 129,
         "py_files": 86,
         "rs_files": 0,
         "c_cpp_files": 0,
-        "md_files": 2,
+        "md_files": 1,
         "test_and_verify_files": 21
       },
       "readme_heading": "Zoe Frontier OS (`v0.1.0`)",
@@ -2477,7 +2531,7 @@
       "head_sha": "f801bcc4fe09edfdcda4d2049cd59cc8d9d1a661",
       "head_date": "2026-12-22T01:08:18-06:00",
       "counts": {
-        "total_files": 38,
+        "total_files": 165,
         "py_files": 3,
         "rs_files": 0,
         "c_cpp_files": 0,
@@ -2537,11 +2591,11 @@
       "head_sha": "7159974af66ec25e408bcd763fe40f95726062d6",
       "head_date": "2026-12-14T07:13:23-06:00",
       "counts": {
-        "total_files": 278,
+        "total_files": 253,
         "py_files": 86,
         "rs_files": 0,
         "c_cpp_files": 0,
-        "md_files": 12,
+        "md_files": 6,
         "test_and_verify_files": 25
       },
       "readme_heading": "Maison Zoe Open Hardware (`maison-zoe-hardware`)",
@@ -2557,11 +2611,11 @@
       "head_sha": "9b0ae07b99a545d42c52686b33fd1b5261c966e8",
       "head_date": "2026-12-14T07:13:21-06:00",
       "counts": {
-        "total_files": 257,
+        "total_files": 253,
         "py_files": 115,
         "rs_files": 0,
         "c_cpp_files": 0,
-        "md_files": 14,
+        "md_files": 13,
         "test_and_verify_files": 17
       },
       "readme_heading": "Graphics Environment Manager",
@@ -2577,11 +2631,11 @@
       "head_sha": "a82dd6c723c0a9121502c244da52c5f30138a191",
       "head_date": "2026-12-14T07:13:19-06:00",
       "counts": {
-        "total_files": 597,
+        "total_files": 74,
         "py_files": 1,
         "rs_files": 0,
         "c_cpp_files": 0,
-        "md_files": 3,
+        "md_files": 2,
         "test_and_verify_files": 1
       },
       "readme_heading": "SafeConvert",
@@ -2597,11 +2651,11 @@
       "head_sha": "3c87d41fbc6ad1d9bd604075de18cda4fa4c4360",
       "head_date": "2026-12-12T18:02:09-06:00",
       "counts": {
-        "total_files": 152,
+        "total_files": 147,
         "py_files": 36,
         "rs_files": 0,
         "c_cpp_files": 0,
-        "md_files": 10,
+        "md_files": 9,
         "test_and_verify_files": 11
       },
       "readme_heading": "Zoe Autonomy",
@@ -2737,11 +2791,11 @@
       "head_sha": "f6e6de1beae776bf4f2b0bc511d0c41eb7a03339",
       "head_date": "2026-12-15T09:57:55-06:00",
       "counts": {
-        "total_files": 19,
+        "total_files": 15,
         "py_files": 6,
         "rs_files": 0,
         "c_cpp_files": 0,
-        "md_files": 2,
+        "md_files": 1,
         "test_and_verify_files": 1
       },
       "readme_heading": "zoe-acoustic-bridge",
@@ -2757,11 +2811,11 @@
       "head_sha": "f1fddd83a7d0eae7604b140d37788ce58583236a",
       "head_date": "2026-12-15T09:39:33-06:00",
       "counts": {
-        "total_files": 234,
+        "total_files": 68,
         "py_files": 53,
         "rs_files": 0,
         "c_cpp_files": 1,
-        "md_files": 10,
+        "md_files": 1,
         "test_and_verify_files": 17
       },
       "readme_heading": "zoe-voice",

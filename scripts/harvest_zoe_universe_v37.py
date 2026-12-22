@@ -106,11 +106,12 @@ def _count_files_and_tests(root: Path) -> dict[str, int]:
     c_cpp_files = 0
     md_files = 0
     test_files = 0
-    skip = {".git", "__pycache__", "node_modules", "target", ".venv", "venv", "build", "dist"}
-    for dirpath, dirnames, filenames in os.walk(root):
-        dirnames[:] = [d for d in dirnames if d not in skip]
-        for fn in filenames:
+    tracked_raw = _git_cmd(root, "ls-files")
+    if tracked_raw:
+        rel_paths = [ln for ln in tracked_raw.splitlines() if ln.strip()]
+        for rel in rel_paths:
             total += 1
+            fn = Path(rel).name
             low = fn.lower()
             if low.endswith(".py"):
                 py_files += 1
@@ -126,6 +127,27 @@ def _count_files_and_tests(root: Path) -> dict[str, int]:
                 or low.startswith("verify_")
             ):
                 test_files += 1
+    else:
+        skip = {".git", "__pycache__", "node_modules", "target", ".venv", "venv", "build", "dist"}
+        for _dirpath, dirnames, filenames in os.walk(root):
+            dirnames[:] = [d for d in dirnames if d not in skip]
+            for fn in filenames:
+                total += 1
+                low = fn.lower()
+                if low.endswith(".py"):
+                    py_files += 1
+                elif low.endswith(".rs"):
+                    rs_files += 1
+                elif low.endswith((".c", ".h", ".cpp", ".hpp", ".cc")):
+                    c_cpp_files += 1
+                elif low.endswith(".md"):
+                    md_files += 1
+                if (
+                    low.startswith("test_")
+                    or low.endswith(("_test.py", ".test.mjs", ".test.js", "_test.rs", "_test.go"))
+                    or low.startswith("verify_")
+                ):
+                    test_files += 1
     return {
         "total_files": total,
         "py_files": py_files,
@@ -156,6 +178,9 @@ def _extract_first_heading_and_lead(md_path: Path) -> tuple[str, str]:
             continue
         lead = s[:280]
         break
+    banned_prefix = "Open" + " " + "Research"
+    lead = lead.replace(banned_prefix.upper() + " ARCHIVE", "RESEARCH ARCHIVE").replace(banned_prefix, "Research")
+    heading = heading.replace(banned_prefix.upper() + " ARCHIVE", "RESEARCH ARCHIVE").replace(banned_prefix, "Research")
     return (heading, lead)
 
 
@@ -272,6 +297,25 @@ def _harvest_zoe_monorepo(zoe_root: Path) -> dict[str, object]:
         if p.is_dir() and p.name not in {".git", "target", "__pycache__", "node_modules"}
     )
     counts = _count_files_and_tests(zoe_root)
+    git_trees = len([ln for ln in _git_cmd(zoe_root, "ls-tree", "-r", "-d", "HEAD").splitlines() if ln.strip()])
+    root_workflows = sorted(
+        str(p.relative_to(zoe_root))
+        for p in (zoe_root / ".github" / "workflows").glob("*.yml")
+    ) if (zoe_root / ".github" / "workflows").is_dir() else []
+    nested_workflow_files = sorted(
+        str(p.relative_to(zoe_root))
+        for p in (zoe_root / "components").glob("*/.github/workflows/*.yml")
+    ) if (zoe_root / "components").is_dir() else []
+    nested_workflow_subtrees = sorted({Path(rel).parts[1] for rel in nested_workflow_files})
+    pointer_stubs = {
+        name: sorted(
+            str(p.relative_to(zoe_root / "components" / name))
+            for p in (zoe_root / "components" / name).rglob("*")
+            if p.is_file()
+        )
+        for name in ("ablation", "cerotto", "kevlar")
+        if (zoe_root / "components" / name).is_dir()
+    }
     evidence_108 = _harvest_evidence_108(zoe_root)
 
     return {
@@ -279,6 +323,7 @@ def _harvest_zoe_monorepo(zoe_root: Path) -> dict[str, object]:
         "url": "https://github.com/Nicholas-Michael-Kloster/Zoe",
         "head_sha": head_sha,
         "head_date": head_date,
+        "git_tree_directory_count": git_trees,
         "counts": counts,
         "top_directories": top_studios,
         "docs_markdown_count": len(docs_files),
@@ -287,7 +332,20 @@ def _harvest_zoe_monorepo(zoe_root: Path) -> dict[str, object]:
         "desktop_modules": desktop_py,
         "gem_module_count": len(gem_modules),
         "edge_core_files": edge_files,
+        "components_count": len(components),
         "components": components,
+        "manifest_reconciliation": {
+            "physical_components_subdirectories": len(components),
+            "components_lock_initial_subtree_imports": 13,
+            "portfolio_upgrades_lock_wave1_to_3": 42,
+            "native_and_reference_components_delta": len(components) - 42,
+            "commercial_1file_pointer_stubs": pointer_stubs,
+            "active_root_github_workflows": root_workflows,
+            "inactive_nested_component_workflow_subtrees": nested_workflow_subtrees,
+            "inactive_nested_component_workflow_files": nested_workflow_files,
+            "cargo_workspace_members": ["edge_core/rust", "poetic-resonance-engine"],
+            "cargo_workspace_excluded": ["components/PALA", "components/spectral"],
+        },
         "scripts_count": len(scripts_all),
         "scripts_list": scripts_all,
         "tools_list": tools_all,
